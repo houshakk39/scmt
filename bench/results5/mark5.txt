@@ -1,0 +1,43 @@
+/tmp/claude-1000/s/058629359577/scratchpad/m5 calls    24  new 0  gone 0  names with an open place: new 0 gone 0
+total: new 0, gone 0, open new 0, open gone 0
+FLASH_FlushCaches 
+--old
+ Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c:620 FLASH_FlushCaches — 3 callers
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:234 HAL_FLASH_Program [only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:357,413,422 HAL_FLASH_IRQHandler [line 357 only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c:222 HAL_FLASHEx_Erase [only if HAL_FLASH_MODULE_ENABLED is defined]
+Note: SCMT 
+--new
+ Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c:620 FLASH_FlushCaches — 3 callers
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:234 HAL_FLASH_Program [only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:357,413,422 HAL_FLASH_IRQHandler [line 357 only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash_ex.c:222 HAL_FLASHEx_Erase [only if HAL_FLASH_MODULE_ENABLED is defined]
+Note: SCMT
+FLASH_WaitForLastOperation 
+--old
+ Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:678 FLASH_WaitForLastOperation — 10 callers
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:185,225 HAL_FLASH_Program [line 185 only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:281 HAL_FLASH_Program_IT [only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:612 HAL_FLASH_OB_Launch [only if HAL_FLASH_MODULE_ENABLED is defined]
+  Driver 
+--new
+ Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:678 FLASH_WaitForLastOperation — 10 callers
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:185,225 HAL_FLASH_Program [line 185 only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:281 HAL_FLASH_Program_IT [only if HAL_FLASH_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_flash.c:612 HAL_FLASH_OB_Launch [only if HAL_FLASH_MODULE_ENABLED is defined]
+  Driver
+HAL_DMA_Abort 
+--old
+ Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c:491 HAL_DMA_Abort — 5 callers
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c:1588,1612 HAL_UART_DMAStop [line 1588 only if HAL_UART_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c:1668,1694 HAL_UART_Abort [line 1668 only if HAL_UART_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c:1764 HAL_UART_AbortTransmit [only if HAL_UART_MODULE_ENABLED is defined]
+  Drivers/STM3 
+--new
+ Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_dma.c:491 HAL_DMA_Abort — 5 callers
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c:1588,1612 HAL_UART_DMAStop [line 1588 only if HAL_UART_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c:1668,1694 HAL_UART_Abort [line 1668 only if HAL_UART_MODULE_ENABLED is defined]
+  Drivers/STM32G4xx_HAL_Driver/Src/stm32g4xx_hal_uart.c:1764 HAL_UART_AbortTransmit [only if HAL_UART_MODULE_ENABLED is defined]
+  Drivers/STM3
+455 questions, 35 different ['FLASH_FlushCaches', 'FLASH_WaitForLastOperation', 'HAL_DMA_Abort', 'HAL_DMA_Abort_IT', 'HAL_DMA_GetError', 'HAL_DMA_GetState', 'HAL_FLASH_EndOfOperationCallback', 'HAL_FLASH_OperationErrorCallback', 'HAL_GetTick', 'HAL_I2C_AddrCallback', 'HAL_I2C_MspDeInit', 'HAL_I2C_MspInit', 'HAL_RCC_GetPCLK1Freq', 'HAL_RCC_GetPCLK2Freq', 'HAL_RCC_GetSysClockFreq', 'HAL_UARTEx_RxEventCallback', 'HAL_UART_AbortReceiveCpltCallback', 'HAL_UART_AbortTransmitCpltCallback', 'HAL_UART_ErrorCallback', 'HAL_UART_MspDeInit']
+without the closing note: 455 questions, 0 different []

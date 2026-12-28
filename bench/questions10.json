@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "common-tokio-1",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "writable (src/net/unix/stream.rs, line 577)",
+  "want": [
+   "src/net/unix/split.rs::writable",
+   "src/net/unix/split_owned.rs::writable"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "common-naga-1",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "resolve_type (src/valid/function.rs, line 315)",
+  "want": [
+   "src/valid/function.rs::resolve_type_inner",
+   "src/valid/function.rs::validate_block_impl"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "common-matplotlib-1",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/matplotlib",
+  "q": "_mpl_modifiers (matplotlib/backends/_backend_tk.py, line 412)",
+  "want": [
+   "matplotlib/backends/_backend_tk.py::_get_key",
+   "matplotlib/backends/_backend_tk.py::button_press_event",
+   "matplotlib/backends/_backend_tk.py::button_release_event",
+   "matplotlib/backends/_backend_tk.py::enter_notify_event",
+   "matplotlib/backends/_backend_tk.py::leave_notify_event",
+   "matplotlib/backends/_backend_tk.py::motion_notify_event",
+   "matplotlib/backends/_backend_tk.py::scroll_event",
+   "matplotlib/backends/_backend_tk.py::scroll_event_windows"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "common-sqlalchemy-1",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "_assert_result (sqlalchemy/testing/suite/test_deprecations.py, line 44)",
+  "want": [
+   "sqlalchemy/testing/suite/test_deprecations.py::_dont_test_select_from_plain_union",
+   "sqlalchemy/testing/suite/test_deprecations.py::test_distinct_selectable_in_unions",
+   "sqlalchemy/testing/suite/test_deprecations.py::test_limit_offset_aliased_selectable_in_unions",
+   "sqlalchemy/testing/suite/test_deprecations.py::test_limit_offset_selectable_in_unions",
+   "sqlalchemy/testing/suite/test_deprecations.py::test_order_by_selectable_in_unions",
+   "sqlalchemy/testing/suite/test_deprecations.py::test_plain_union"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "common-tokio-2",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "park_timeout (src/runtime/driver.rs, line 72)",
+  "want": [
+   "src/runtime/scheduler/current_thread/mod.rs::park_internal",
+   "src/runtime/scheduler/multi_thread/park.rs::park_driver"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "common-naga-2",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "finish (src/front/wgsl/lower/template_list.rs, line 31)",
+  "want": [
+   "src/front/wgsl/lower/mod.rs::call",
+   "src/front/wgsl/lower/mod.rs::type_specifier",
+   "src/front/wgsl/lower/mod.rs::var_address_space"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-matplotlib-2",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/matplotlib",
+  "q": "_get_key (matplotlib/backends/backend_wx.py, line 719)",
+  "want": [
+   "matplotlib/backends/backend_wx.py::_on_key_down",
+   "matplotlib/backends/backend_wx.py::_on_key_up"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-sqlalchemy-2",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "against (sqlalchemy/testing/exclusions.py, line 431)",
+  "want": [
+   "sqlalchemy/testing/schema.py::Table",
+   "sqlalchemy/testing/schema.py::_schema_column"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-3",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "skip_drop (src/sync/rwlock/owned_write_guard_mapped.rs, line 37)",
+  "want": [
+   "src/sync/rwlock/owned_write_guard_mapped.rs::map",
+   "src/sync/rwlock/owned_write_guard_mapped.rs::try_map"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-3",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "members (src/proc/overloads/regular.rs, line 83)",
+  "want": [
+   "src/proc/overloads/regular.rs::allowed_args",
+   "src/proc/overloads/regular.rs::rules"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-matplotlib-3",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/matplotlib",
+  "q": "_get_font (matplotlib/textpath.py, line 30)",
+  "want": [
+   "matplotlib/backend_bases.py::get_text_width_height_descent",
+   "matplotlib/backends/backend_svg.py::_draw_text_as_path",
+   "matplotlib/textpath.py::get_text_path",
+   "matplotlib/textpath.py::get_text_width_height_descent"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-sqlalchemy-3",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "_copy (sqlalchemy/ext/hybrid.py, line 1132)",
+  "want": [
+   "sqlalchemy/ext/hybrid.py::comparator",
+   "sqlalchemy/ext/hybrid.py::deleter",
+   "sqlalchemy/ext/hybrid.py::expression",
+   "sqlalchemy/ext/hybrid.py::getter",
+   "sqlalchemy/ext/hybrid.py::setter",
+   "sqlalchemy/ext/hybrid.py::update_expression"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-4",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "poll_write_ready (src/runtime/io/registration.rs, line 126)",
+  "want": [
+   "src/io/async_fd.rs::poll_write_ready",
+   "src/io/async_fd.rs::poll_write_ready_mut",
+   "src/net/tcp/stream.rs::poll_write_ready",
+   "src/net/udp.rs::poll_send_ready",
+   "src/net/unix/datagram/socket.rs::poll_send_ready",
+   "src/net/unix/pipe.rs::poll_write_ready",
+   "src/net/unix/stream.rs::connect_addr",
+   "src/net/unix/stream.rs::connect_mio",
+   "src/net/unix/stream.rs::poll_write_ready"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-4",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "extend (src/ir/block.rs, line 43)",
+  "want": [
+   "src/front/spv/function.rs::process_entry_point",
+   "src/front/spv/mod.rs::get_expr_handle",
+   "src/front/spv/mod.rs::parse_atomic_expr_with_value",
+   "src/front/spv/next_block.rs::make_index_literal",
+   "src/front/spv/next_block.rs::next_block",
+   "src/front/wgsl/lower/mod.rs::atomic_helper",
+   "src/front/wgsl/lower/mod.rs::call",
+   "src/front/wgsl/lower/mod.rs::call_builtin",
+   "src/front/wgsl/lower/mod.rs::interrupt_emitter",
+   "src/front/wgsl/lower/mod.rs::statement",
+   "src/front/wgsl/lower/mod.rs::with_nested_runtime_expression_ctx",
+   "src/proc/constant_evaluator.rs::append_expr"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-matplotlib-4",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/matplotlib",
+  "q": "_update_buttons_checked (matplotlib/backends/_backend_gtk.py, line 286)",
+  "want": [
+   "matplotlib/backends/_backend_gtk.py::pan",
+   "matplotlib/backends/_backend_gtk.py::zoom"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-sqlalchemy-4",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "_set (sqlalchemy/ext/hybrid.py, line 1189)",
+  "want": [
+   "sqlalchemy/ext/hybrid.py::comparator",
+   "sqlalchemy/ext/hybrid.py::deleter",
+   "sqlalchemy/ext/hybrid.py::expression",
+   "sqlalchemy/ext/hybrid.py::getter",
+   "sqlalchemy/ext/hybrid.py::setter",
+   "sqlalchemy/ext/hybrid.py::update_expression"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-5",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "header (src/runtime/task/raw.rs, line 245)",
+  "want": [
+   "src/runtime/task/harness.rs::try_set_join_waker",
+   "src/runtime/task/join.rs::is_finished",
+   "src/runtime/task/mod.rs::drop",
+   "src/runtime/task/mod.rs::header",
+   "src/runtime/task/raw.rs::dealloc",
+   "src/runtime/task/raw.rs::drop_abort_handle",
+   "src/runtime/task/raw.rs::drop_join_handle_slow",
+   "src/runtime/task/raw.rs::get_queue_next",
+   "src/runtime/task/raw.rs::poll",
+   "src/runtime/task/raw.rs::ref_inc",
+   "src/runtime/task/raw.rs::schedule",
+   "src/runtime/task/raw.rs::set_queue_next",
+   "src/runtime/task/raw.rs::shutdown",
+   "src/runtime/task/raw.rs::state",
+   "src/runtime/task/raw.rs::try_read_output"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-5",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "to_hlsl_str (src/back/hlsl/mod.rs, line 301)",
+  "want": [
+   "src/back/hlsl/help.rs::write_image_type",
+   "src/back/hlsl/help.rs::write_wrapped_image_query_function_name"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-sqlalchemy-5",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "check (sqlalchemy/testing/suite/test_reflection.py, line 2966)",
+  "want": [
+   "sqlalchemy/testing/suite/test_reflection.py::test_reflect_identity",
+   "sqlalchemy/testing/suite/test_reflection.py::test_reflect_identity_schema"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-6",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "local_addr (src/net/tcp/stream.rs, line 319)",
+  "want": [
+   "src/net/tcp/split.rs::local_addr",
+   "src/net/tcp/split_owned.rs::local_addr"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-6",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "add (src/diagnostic_filter.rs, line 145)",
+  "want": [
+   "src/front/wgsl/parse/mod.rs::block",
+   "src/front/wgsl/parse/mod.rs::global_decl",
+   "src/front/wgsl/parse/mod.rs::parse"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-sqlalchemy-6",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "_from_objects (sqlalchemy/sql/base.py, line 235)",
+  "want": [
+   "sqlalchemy/sql/compiler.py::_setup_select_stack",
+   "sqlalchemy/sql/compiler.py::visit_update",
+   "sqlalchemy/sql/dml.py::_make_extra_froms",
+   "sqlalchemy/sql/selectable.py::_copy_internals",
+   "sqlalchemy/sql/selectable.py::_hide_froms",
+   "sqlalchemy/sql/util.py::find_join_source",
+   "sqlalchemy/sql/util.py::find_left_clause_that_matches_given",
+   "sqlalchemy/sql/util.py::find_left_clause_to_join_from"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-7",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "peer_addr (src/net/tcp/stream.rs, line 342)",
+  "want": [
+   "src/net/tcp/split.rs::peer_addr",
+   "src/net/tcp/split_owned.rs::peer_addr"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-7",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "write_type (src/back/wgsl/writer.rs, line 687)",
+  "want": [
+   "src/back/wgsl/writer.rs::write_function",
+   "src/back/wgsl/writer.rs::write_global",
+   "src/back/wgsl/writer.rs::write_global_constant",
+   "src/back/wgsl/writer.rs::write_override",
+   "src/back/wgsl/writer.rs::write_possibly_const_expression",
+   "src/back/wgsl/writer.rs::write_struct"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-sqlalchemy-7",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/sqlalchemy",
+  "q": "coerce (sqlalchemy/orm/path_registry.py, line 334)",
+  "want": [
+   "sqlalchemy/orm/context.py::_dump_option_struct",
+   "sqlalchemy/orm/loading.py::invoke",
+   "sqlalchemy/orm/path_registry.py::_truncate_recursive",
+   "sqlalchemy/orm/path_registry.py::deserialize",
+   "sqlalchemy/orm/strategies.py::_get_leftmost",
+   "sqlalchemy/orm/strategies.py::_splice_nested_inner_join",
+   "sqlalchemy/orm/strategy_options.py::_adjust_effective_path_for_current_path",
+   "sqlalchemy/orm/strategy_options.py::_apply_to_parent",
+   "sqlalchemy/orm/strategy_options.py::_prepare_for_compile_state",
+   "sqlalchemy/orm/strategy_options.py::_prepend_path",
+   "sqlalchemy/orm/strategy_options.py::_recurse"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-8",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "upgrade (src/sync/mpsc/chan.rs, line 176)",
+  "want": [
+   "src/sync/mpsc/bounded.rs::upgrade",
+   "src/sync/mpsc/unbounded.rs::upgrade"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-8",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "write_function (src/back/spv/writer.rs, line 1260)",
+  "want": [
+   "src/back/spv/writer.rs::write_entry_point",
+   "src/back/spv/writer.rs::write_logical_layout"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-9",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "readable (src/net/tcp/stream.rs, line 542)",
+  "want": [
+   "src/net/tcp/split.rs::readable",
+   "src/net/tcp/split_owned.rs::readable"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-naga-9",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/naga",
+  "q": "compare_types (src/valid/function.rs, line 337)",
+  "want": [
+   "src/valid/function.rs::validate_block_impl",
+   "src/valid/function.rs::validate_call"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "common-tokio-10",
+  "kind": "callers",
+  "group": "common",
+  "dir": "r10/tokio",
+  "q": "downgrade (src/sync/mpsc/chan.rs, line 169)",
+  "want": [
+   "src/sync/mpsc/bounded.rs::downgrade",
+   "src/sync/mpsc/unbounded.rs::downgrade"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-tokio-1",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/tokio",
+  "q": "rt (src/runtime/time/tests/mod.rs, line 35)",
+  "want": [
+   "src/runtime/time/tests/mod.rs::advance_wakes_parked_driver",
+   "src/runtime/time/tests/mod.rs::change_waker",
+   "src/runtime/time/tests/mod.rs::drop_timer",
+   "src/runtime/time/tests/mod.rs::instant_to_tick_max",
+   "src/runtime/time/tests/mod.rs::interval_poll_tick_races_with_fire",
+   "src/runtime/time/tests/mod.rs::pause_wakes_parked_driver",
+   "src/runtime/time/tests/mod.rs::poll_process_levels",
+   "src/runtime/time/tests/mod.rs::poll_process_levels_targeted",
+   "src/runtime/time/tests/mod.rs::reset_future",
+   "src/runtime/time/tests/mod.rs::single_timer"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "many-naga-1",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "resolve (src/proc/mod.rs, line 586)",
+  "want": [
+   "src/back/glsl/writer.rs::write_array_size",
+   "src/back/glsl/writer.rs::write_varying",
+   "src/back/glsl/writer.rs::write_zero_init_value",
+   "src/back/hlsl/conv.rs::size_hlsl",
+   "src/back/hlsl/writer.rs::write_array_size",
+   "src/back/msl/writer.rs::write_type_defs",
+   "src/back/msl/writer.rs::write_workgroup_variable_initialization",
+   "src/back/spv/writer.rs::write_std140_compat_type_declaration",
+   "src/back/spv/writer.rs::write_type_declaration_arena",
+   "src/back/spv/writer.rs::write_wrapped_convert_from_std140_compat_type",
+   "src/proc/index.rs::indexable_length_resolved",
+   "src/proc/type_methods.rs::try_size",
+   "src/valid/type.rs::validate_type"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "many-matplotlib-1",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "unit_circle (matplotlib/path.py, line 849)",
+  "want": [
+   "matplotlib/collections.py::__init__",
+   "matplotlib/hatch.py::__init__",
+   "matplotlib/markers.py::_set_circle",
+   "matplotlib/patches.py::__call__",
+   "matplotlib/patches.py::__init__",
+   "matplotlib/spines.py::circular_spine",
+   "matplotlib/tests/test_artist.py::test_clipping",
+   "matplotlib/tests/test_backend_cairo.py::test_patch_alpha_coloring",
+   "matplotlib/tests/test_determinism.py::_save_figure",
+   "matplotlib/tests/test_patches.py::test_clip_to_bbox",
+   "matplotlib/tests/test_patches.py::test_patch_alpha_coloring",
+   "matplotlib/tests/test_patches.py::test_patch_alpha_override",
+   "matplotlib/tests/test_patches.py::test_patch_custom_linestyle",
+   "matplotlib/tests/test_patches.py::test_patch_linestyle_accents",
+   "matplotlib/tests/test_patches.py::test_patch_linestyle_none",
+   "matplotlib/tests/test_path.py::test_contains_points_negative_radius",
+   "matplotlib/tests/test_path.py::test_readonly_path",
+   "matplotlib/tests/test_patheffects.py::test_tickedstroke"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "many-sqlalchemy-1",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "_get_table_key (sqlalchemy/sql/schema.py, line 174)",
+  "want": [
+   "sqlalchemy/orm/clsregistry.py::__getattr__",
+   "sqlalchemy/sql/schema.py::__init__",
+   "sqlalchemy/sql/schema.py::__str__",
+   "sqlalchemy/sql/schema.py::_add_table",
+   "sqlalchemy/sql/schema.py::_new",
+   "sqlalchemy/sql/schema.py::_remove_table",
+   "sqlalchemy/sql/schema.py::_resolve_col_tokens",
+   "sqlalchemy/sql/schema.py::_table_key",
+   "sqlalchemy/sql/schema.py::key",
+   "sqlalchemy/sql/schema.py::to_metadata"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "many-tokio-2",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/tokio",
+  "q": "available_permits (src/sync/batch_semaphore.rs, line 231)",
+  "want": [
+   "src/sync/batch_semaphore.rs::fmt",
+   "src/sync/mpsc/bounded.rs::capacity",
+   "src/sync/mpsc/chan.rs::is_idle",
+   "src/sync/semaphore.rs::available_permits",
+   "src/sync/tests/semaphore_batch.rs::cancel_acquire_releases_permits",
+   "src/sync/tests/semaphore_batch.rs::close_semaphore_notifies_permit2",
+   "src/sync/tests/semaphore_batch.rs::close_semaphore_prevents_acquire",
+   "src/sync/tests/semaphore_batch.rs::forget_permits_basic",
+   "src/sync/tests/semaphore_batch.rs::poll_acquire_many_available",
+   "src/sync/tests/semaphore_batch.rs::poll_acquire_many_unavailable",
+   "src/sync/tests/semaphore_batch.rs::poll_acquire_one_available",
+   "src/sync/tests/semaphore_batch.rs::poll_acquire_one_unavailable",
+   "src/sync/tests/semaphore_batch.rs::poll_acquire_one_zero_permits",
+   "src/sync/tests/semaphore_batch.rs::try_acquire_many_available",
+   "src/sync/tests/semaphore_batch.rs::try_acquire_many_unavailable",
+   "src/sync/tests/semaphore_batch.rs::try_acquire_one_available",
+   "src/sync/tests/semaphore_batch.rs::try_acquire_one_unavailable",
+   "src/sync/tests/semaphore_batch.rs::update_permits_many_times"
+  ],
+  "pilot": true
+ },
+ {
+  "id": "many-naga-2",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "expect_at_least (src/front/spv/mod.rs, line 118)",
+  "want": [
+   "src/front/spv/mod.rs::parse_composite_constant",
+   "src/front/spv/mod.rs::parse_constant",
+   "src/front/spv/mod.rs::parse_decorate",
+   "src/front/spv/mod.rs::parse_entry_point",
+   "src/front/spv/mod.rs::parse_execution_mode",
+   "src/front/spv/mod.rs::parse_ext_inst_import",
+   "src/front/spv/mod.rs::parse_extension",
+   "src/front/spv/mod.rs::parse_global_variable",
+   "src/front/spv/mod.rs::parse_member_decorate",
+   "src/front/spv/mod.rs::parse_member_name",
+   "src/front/spv/mod.rs::parse_module_processed",
+   "src/front/spv/mod.rs::parse_name",
+   "src/front/spv/mod.rs::parse_source_extension",
+   "src/front/spv/mod.rs::parse_string",
+   "src/front/spv/mod.rs::parse_type_function",
+   "src/front/spv/mod.rs::parse_type_struct",
+   "src/front/spv/next_block.rs::next_block"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-2",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "_short_float_fmt (matplotlib/backends/backend_svg.py, line 99)",
+  "want": [
+   "matplotlib/backends/backend_svg.py::__init__",
+   "matplotlib/backends/backend_svg.py::_draw_gouraud_triangle",
+   "matplotlib/backends/backend_svg.py::_draw_text_as_path",
+   "matplotlib/backends/backend_svg.py::_draw_text_as_text",
+   "matplotlib/backends/backend_svg.py::_generate_transform",
+   "matplotlib/backends/backend_svg.py::_get_style_dict",
+   "matplotlib/backends/backend_svg.py::_write_clips",
+   "matplotlib/backends/backend_svg.py::draw_image",
+   "matplotlib/backends/backend_svg.py::draw_markers",
+   "matplotlib/backends/backend_svg.py::draw_path_collection"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-2",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "format_sequence (sqlalchemy/sql/compiler.py, line 7600)",
+  "want": [
+   "sqlalchemy/dialects/mssql/base.py::fire_sequence",
+   "sqlalchemy/dialects/mssql/base.py::visit_sequence",
+   "sqlalchemy/dialects/mysql/base.py::fire_sequence",
+   "sqlalchemy/dialects/mysql/base.py::visit_sequence",
+   "sqlalchemy/dialects/oracle/base.py::fire_sequence",
+   "sqlalchemy/dialects/oracle/base.py::visit_sequence",
+   "sqlalchemy/dialects/postgresql/base.py::fire_sequence",
+   "sqlalchemy/dialects/postgresql/base.py::visit_sequence",
+   "sqlalchemy/sql/compiler.py::visit_create_sequence",
+   "sqlalchemy/sql/compiler.py::visit_drop_sequence",
+   "sqlalchemy/sql/compiler.py::visit_sequence"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-tokio-3",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/tokio",
+  "q": "run_one (src/fs/mocks.rs, line 183)",
+  "want": [
+   "src/fs/file/tests.rs::busy_file_seek_error",
+   "src/fs/file/tests.rs::incomplete_flush_followed_by_write",
+   "src/fs/file/tests.rs::incomplete_partial_read_followed_by_write",
+   "src/fs/file/tests.rs::incomplete_read_followed_by_flush",
+   "src/fs/file/tests.rs::incomplete_read_followed_by_overflowing_relative_seek",
+   "src/fs/file/tests.rs::incomplete_read_followed_by_write",
+   "src/fs/file/tests.rs::metadata_ordered_after_write",
+   "src/fs/file/tests.rs::open_read",
+   "src/fs/file/tests.rs::open_set_len_err",
+   "src/fs/file/tests.rs::open_set_len_ok",
+   "src/fs/file/tests.rs::open_write",
+   "src/fs/file/tests.rs::partial_read_set_len_ok",
+   "src/fs/file/tests.rs::read_err",
+   "src/fs/file/tests.rs::read_err_then_read_success",
+   "src/fs/file/tests.rs::read_twice_before_dispatch",
+   "src/fs/file/tests.rs::read_with_bigger_buf",
+   "src/fs/file/tests.rs::read_with_buffer_larger_than_max",
+   "src/fs/file/tests.rs::read_with_smaller_buf",
+   "src/fs/file/tests.rs::set_permissions_ordered_after_write",
+   "src/fs/file/tests.rs::sync_all_err_ordered_after_write",
+   "src/fs/file/tests.rs::sync_all_ordered_after_write",
+   "src/fs/file/tests.rs::sync_data_err_ordered_after_write",
+   "src/fs/file/tests.rs::sync_data_ordered_after_write",
+   "src/fs/file/tests.rs::write_err_incomplete_read_followed_by_set_len",
+   "src/fs/file/tests.rs::write_err_incomplete_seek_followed_by_into_std",
+   "src/fs/file/tests.rs::write_read_flush_err",
+   "src/fs/file/tests.rs::write_read_write_err",
+   "src/fs/file/tests.rs::write_seek_flush_err",
+   "src/fs/file/tests.rs::write_seek_write_err",
+   "src/fs/file/tests.rs::write_twice_before_dispatch",
+   "src/fs/file/tests.rs::write_with_buffer_larger_than_max",
+   "src/fs/file/tests.rs::write_write_err"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-3",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "start (src/proc/emitter.rs, line 10)",
+  "want": [
+   "src/front/spv/function.rs::process_entry_point",
+   "src/front/spv/mod.rs::get_expr_handle",
+   "src/front/spv/mod.rs::parse_atomic_expr_with_value",
+   "src/front/spv/next_block.rs::make_index_literal",
+   "src/front/spv/next_block.rs::next_block",
+   "src/front/wgsl/lower/mod.rs::atomic_helper",
+   "src/front/wgsl/lower/mod.rs::call",
+   "src/front/wgsl/lower/mod.rs::call_builtin",
+   "src/front/wgsl/lower/mod.rs::interrupt_emitter",
+   "src/front/wgsl/lower/mod.rs::statement",
+   "src/front/wgsl/lower/mod.rs::with_nested_runtime_expression_ctx",
+   "src/proc/constant_evaluator.rs::append_expr"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-3",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "_nums_to_str (matplotlib/backends/backend_ps.py, line 72)",
+  "want": [
+   "matplotlib/backends/backend_ps.py::_draw_ps",
+   "matplotlib/backends/backend_ps.py::_get_clip_cmd",
+   "matplotlib/backends/backend_ps.py::_print_figure",
+   "matplotlib/backends/backend_ps.py::_print_figure_tex",
+   "matplotlib/backends/backend_ps.py::_serialize_type42",
+   "matplotlib/backends/backend_ps.py::draw_markers",
+   "matplotlib/backends/backend_ps.py::draw_tex",
+   "matplotlib/backends/backend_ps.py::set_color",
+   "matplotlib/backends/backend_ps.py::set_linedash",
+   "matplotlib/backends/backend_ps.py::set_linewidth"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-3",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "_generate_generic_binary (sqlalchemy/sql/compiler.py, line 3450)",
+  "want": [
+   "sqlalchemy/dialects/mysql/base.py::_regexp_match",
+   "sqlalchemy/dialects/postgresql/base.py::_regexp_match",
+   "sqlalchemy/dialects/postgresql/base.py::visit_bitwise_xor_op_binary",
+   "sqlalchemy/dialects/postgresql/base.py::visit_json_getitem_op_binary",
+   "sqlalchemy/dialects/postgresql/base.py::visit_json_path_getitem_op_binary",
+   "sqlalchemy/dialects/sqlite/base.py::visit_bitwise_xor_op_binary",
+   "sqlalchemy/dialects/sqlite/base.py::visit_not_regexp_match_op_binary",
+   "sqlalchemy/dialects/sqlite/base.py::visit_regexp_match_op_binary",
+   "sqlalchemy/sql/compiler.py::visit_between_op_binary",
+   "sqlalchemy/sql/compiler.py::visit_binary",
+   "sqlalchemy/sql/compiler.py::visit_custom_op_binary",
+   "sqlalchemy/sql/compiler.py::visit_not_between_op_binary",
+   "sqlalchemy/sql/compiler.py::visit_not_in_op_binary",
+   "sqlalchemy/sql/compiler.py::visit_not_regexp_match_op_binary",
+   "sqlalchemy/sql/compiler.py::visit_regexp_match_op_binary"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-tokio-4",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/tokio",
+  "q": "is_complete (src/runtime/task/state.rs, line 599)",
+  "want": [
+   "src/runtime/task/abort.rs::is_finished",
+   "src/runtime/task/harness.rs::can_read_output",
+   "src/runtime/task/join.rs::is_finished",
+   "src/runtime/task/state.rs::fmt",
+   "src/runtime/task/state.rs::set_join_waker",
+   "src/runtime/task/state.rs::transition_to_complete",
+   "src/runtime/task/state.rs::transition_to_join_handle_dropped",
+   "src/runtime/task/state.rs::transition_to_notified_and_cancel",
+   "src/runtime/task/state.rs::transition_to_notified_by_ref",
+   "src/runtime/task/state.rs::transition_to_notified_by_val",
+   "src/runtime/task/state.rs::unset_waker",
+   "src/runtime/task/state.rs::unset_waker_after_complete"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-4",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "get_u32_type_id (src/back/spv/writer.rs, line 385)",
+  "want": [
+   "src/back/spv/block.rs::maybe_write_uniform_matcx2_dynamic_access",
+   "src/back/spv/block.rs::write_force_bounded_loop_instructions",
+   "src/back/spv/index.rs::write_restricted_index",
+   "src/back/spv/index.rs::write_runtime_array_length",
+   "src/back/spv/index.rs::write_sequence_max_index",
+   "src/back/spv/mesh_shader.rs::write_entry_point_mesh_shader_info",
+   "src/back/spv/mesh_shader.rs::write_entry_point_task_return",
+   "src/back/spv/mesh_shader.rs::write_mesh_copy_body",
+   "src/back/spv/mesh_shader.rs::write_mesh_copy_loop",
+   "src/back/spv/mesh_shader.rs::write_mesh_shader_return",
+   "src/back/spv/mesh_shader.rs::write_mesh_shader_wrapper",
+   "src/back/spv/mesh_shader.rs::write_task_shader_wrapper",
+   "src/back/spv/ray/mod.rs::write_ray_flags_contains_flags",
+   "src/back/spv/ray/query.rs::write_ray_query_confirm_intersection",
+   "src/back/spv/ray/query.rs::write_ray_query_generate_intersection",
+   "src/back/spv/ray/query.rs::write_ray_query_get_intersection_function",
+   "src/back/spv/ray/query.rs::write_ray_query_get_vertex_positions",
+   "src/back/spv/ray/query.rs::write_ray_query_initialize",
+   "src/back/spv/ray/query.rs::write_ray_query_proceed",
+   "src/back/spv/ray/query.rs::write_ray_query_terminate",
+   "src/back/spv/writer.rs::generate_workgroup_vars_init_block",
+   "src/back/spv/writer.rs::get_tuple_of_u32s_ty_id",
+   "src/back/spv/writer.rs::write_function",
+   "src/back/spv/writer.rs::write_wrapped_matcx2_get_column"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-4",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "_safe_first_finite (matplotlib/cbook.py, line 1705)",
+  "want": [
+   "matplotlib/axes/_axes.py::_convert_dx",
+   "matplotlib/axes/_axes.py::_parse_scatter_color_args",
+   "matplotlib/axes/_axes.py::broken_barh",
+   "matplotlib/axes/_axes.py::errorbar",
+   "matplotlib/dates.py::default_units",
+   "matplotlib/tests/test_cbook.py::test__safe_first_finite_all_inf",
+   "matplotlib/tests/test_cbook.py::test__safe_first_finite_all_nan",
+   "matplotlib/tests/test_cbook.py::test_flatiter",
+   "matplotlib/tests/test_cbook.py::test_safe_first_element_pandas_series",
+   "matplotlib/tests/test_cbook.py::test_safe_first_element_with_none",
+   "matplotlib/units.py::get_converter"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-4",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "_reset_memoizations (sqlalchemy/util/langhelpers.py, line 1216)",
+  "want": [
+   "sqlalchemy/engine/cursor.py::_rewind",
+   "sqlalchemy/engine/cursor.py::splice_horizontally",
+   "sqlalchemy/engine/cursor.py::splice_vertically",
+   "sqlalchemy/engine/result.py::_soft_close",
+   "sqlalchemy/orm/instrumentation.py::instrument_attribute",
+   "sqlalchemy/orm/instrumentation.py::uninstrument_attribute",
+   "sqlalchemy/orm/mapper.py::_expire_memoizations",
+   "sqlalchemy/sql/elements.py::_copy_internals",
+   "sqlalchemy/sql/schema.py::_set_parent",
+   "sqlalchemy/sql/selectable.py::_copy_internals",
+   "sqlalchemy/sql/selectable.py::_populate_column_collection",
+   "sqlalchemy/sql/selectable.py::_refresh_for_new_column",
+   "sqlalchemy/sql/selectable.py::add_columns"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-5",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "parse_str (src/front/wgsl/mod.rs, line 86)",
+  "want": [
+   "src/front/wgsl/error.rs::test_notes",
+   "src/front/wgsl/mod.rs::assert_parse_err",
+   "src/front/wgsl/tests.rs::binary_expression_mixed_scalar_and_vector_operands",
+   "src/front/wgsl/tests.rs::parse_alias",
+   "src/front/wgsl/tests.rs::parse_array_length",
+   "src/front/wgsl/tests.rs::parse_assignment_statements",
+   "src/front/wgsl/tests.rs::parse_comment",
+   "src/front/wgsl/tests.rs::parse_expressions",
+   "src/front/wgsl/tests.rs::parse_if",
+   "src/front/wgsl/tests.rs::parse_local_var_address_space",
+   "src/front/wgsl/tests.rs::parse_loop",
+   "src/front/wgsl/tests.rs::parse_parentheses_if",
+   "src/front/wgsl/tests.rs::parse_parentheses_switch",
+   "src/front/wgsl/tests.rs::parse_pointers",
+   "src/front/wgsl/tests.rs::parse_postfix",
+   "src/front/wgsl/tests.rs::parse_standard_fun",
+   "src/front/wgsl/tests.rs::parse_statement",
+   "src/front/wgsl/tests.rs::parse_storage_buffers",
+   "src/front/wgsl/tests.rs::parse_struct",
+   "src/front/wgsl/tests.rs::parse_struct_instantiation",
+   "src/front/wgsl/tests.rs::parse_switch",
+   "src/front/wgsl/tests.rs::parse_switch_default_in_case",
+   "src/front/wgsl/tests.rs::parse_switch_optional_colon_in_case",
+   "src/front/wgsl/tests.rs::parse_texture_load",
+   "src/front/wgsl/tests.rs::parse_texture_load_store_expecting_four_args",
+   "src/front/wgsl/tests.rs::parse_texture_query",
+   "src/front/wgsl/tests.rs::parse_texture_store",
+   "src/front/wgsl/tests.rs::parse_type_cast",
+   "src/front/wgsl/tests.rs::parse_type_coercion",
+   "src/front/wgsl/tests.rs::parse_type_inference",
+   "src/front/wgsl/tests.rs::parse_types",
+   "src/front/wgsl/tests.rs::shadowing_predeclared_types",
+   "src/valid/immediates.rs::from_type_excludes_struct_padding"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-5",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "generate_EventCollection_plot (matplotlib/tests/test_collections.py, line 29)",
+  "want": [
+   "matplotlib/tests/test_collections.py::test__EventCollection__add_positions",
+   "matplotlib/tests/test_collections.py::test__EventCollection__append_positions",
+   "matplotlib/tests/test_collections.py::test__EventCollection__extend_positions",
+   "matplotlib/tests/test_collections.py::test__EventCollection__get_props",
+   "matplotlib/tests/test_collections.py::test__EventCollection__set_color",
+   "matplotlib/tests/test_collections.py::test__EventCollection__set_linelength",
+   "matplotlib/tests/test_collections.py::test__EventCollection__set_lineoffset",
+   "matplotlib/tests/test_collections.py::test__EventCollection__set_orientation",
+   "matplotlib/tests/test_collections.py::test__EventCollection__set_positions",
+   "matplotlib/tests/test_collections.py::test__EventCollection__set_prop",
+   "matplotlib/tests/test_collections.py::test__EventCollection__switch_orientation",
+   "matplotlib/tests/test_collections.py::test__EventCollection__switch_orientation_2x"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-5",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "_extend_numeric (sqlalchemy/dialects/mysql/base.py, line 2094)",
+  "want": [
+   "sqlalchemy/dialects/mysql/base.py::visit_BIGINT",
+   "sqlalchemy/dialects/mysql/base.py::visit_DECIMAL",
+   "sqlalchemy/dialects/mysql/base.py::visit_DOUBLE",
+   "sqlalchemy/dialects/mysql/base.py::visit_FLOAT",
+   "sqlalchemy/dialects/mysql/base.py::visit_INTEGER",
+   "sqlalchemy/dialects/mysql/base.py::visit_MEDIUMINT",
+   "sqlalchemy/dialects/mysql/base.py::visit_NUMERIC",
+   "sqlalchemy/dialects/mysql/base.py::visit_REAL",
+   "sqlalchemy/dialects/mysql/base.py::visit_SMALLINT",
+   "sqlalchemy/dialects/mysql/base.py::visit_TINYINT"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-6",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "load (src/back/spv/instructions.rs, line 497)",
+  "want": [
+   "src/back/spv/block.rs::cache_expression_value",
+   "src/back/spv/block.rs::maybe_write_load_uniform_matcx2_struct_member",
+   "src/back/spv/block.rs::write_checked_load",
+   "src/back/spv/block.rs::write_epilogue_frag_depth_clamp",
+   "src/back/spv/block.rs::write_epilogue_position_y_flip",
+   "src/back/spv/block.rs::write_force_bounded_loop_instructions",
+   "src/back/spv/mesh_shader.rs::write_mesh_copy_body",
+   "src/back/spv/mesh_shader.rs::write_mesh_copy_loop",
+   "src/back/spv/mesh_shader.rs::write_mesh_shader_return",
+   "src/back/spv/mesh_shader.rs::write_mesh_shader_wrapper",
+   "src/back/spv/ray/query.rs::write_ray_query_confirm_intersection",
+   "src/back/spv/ray/query.rs::write_ray_query_generate_intersection",
+   "src/back/spv/ray/query.rs::write_ray_query_get_intersection_function",
+   "src/back/spv/ray/query.rs::write_ray_query_get_vertex_positions",
+   "src/back/spv/ray/query.rs::write_ray_query_proceed",
+   "src/back/spv/ray/query.rs::write_ray_query_terminate",
+   "src/back/spv/writer.rs::generate_workgroup_vars_init_block",
+   "src/back/spv/writer.rs::load_io_with_f16_polyfill",
+   "src/back/spv/writer.rs::write_function"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-6",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "example_pcolor (matplotlib/tests/test_constrainedlayout.py, line 31)",
+  "want": [
+   "matplotlib/tests/test_constrainedlayout.py::test_colorbar_align",
+   "matplotlib/tests/test_constrainedlayout.py::test_colorbar_location",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout11",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout11rat",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout13",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout14",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout3",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout4",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout5",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout6",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout8",
+   "matplotlib/tests/test_constrainedlayout.py::test_constrained_layout9"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-6",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "state_str (sqlalchemy/orm/base.py, line 356)",
+  "want": [
+   "sqlalchemy/orm/attributes.py::backref_listeners",
+   "sqlalchemy/orm/attributes.py::set",
+   "sqlalchemy/orm/attributes.py::sethasparent",
+   "sqlalchemy/orm/base.py::instance_str",
+   "sqlalchemy/orm/base.py::state_attribute_str",
+   "sqlalchemy/orm/dynamic.py::_iter",
+   "sqlalchemy/orm/exc.py::__init__",
+   "sqlalchemy/orm/identity.py::_killed",
+   "sqlalchemy/orm/identity.py::add",
+   "sqlalchemy/orm/loading.py::_validate_version_id",
+   "sqlalchemy/orm/loading.py::_warn_for_runid_changed",
+   "sqlalchemy/orm/loading.py::load_scalar_attributes",
+   "sqlalchemy/orm/mapper.py::_configure_polymorphic_setter",
+   "sqlalchemy/orm/persistence.py::_organize_states_for_save",
+   "sqlalchemy/orm/relationships.py::_get_attr_w_warn_on_none",
+   "sqlalchemy/orm/session.py::_before_attach",
+   "sqlalchemy/orm/session.py::_delete_impl",
+   "sqlalchemy/orm/session.py::_merge",
+   "sqlalchemy/orm/session.py::_register_persistent",
+   "sqlalchemy/orm/session.py::_save_impl",
+   "sqlalchemy/orm/session.py::_update_impl",
+   "sqlalchemy/orm/session.py::_validate_persistent",
+   "sqlalchemy/orm/session.py::expunge",
+   "sqlalchemy/orm/strategies.py::_load_for_state",
+   "sqlalchemy/orm/sync.py::clear",
+   "sqlalchemy/orm/unitofwork.py::__repr__"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-7",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "variable (src/back/spv/instructions.rs, line 479)",
+  "want": [
+   "src/back/spv/block.rs::spill_to_internal_variable",
+   "src/back/spv/block.rs::write_force_bounded_loop_instructions",
+   "src/back/spv/mesh_shader.rs::write_entry_point_mesh_shader_info",
+   "src/back/spv/mesh_shader.rs::write_mesh_return_global_variable",
+   "src/back/spv/mesh_shader.rs::write_mesh_shader_wrapper",
+   "src/back/spv/ray/query.rs::write_ray_query_generate_intersection",
+   "src/back/spv/ray/query.rs::write_ray_query_get_intersection_function",
+   "src/back/spv/ray/query.rs::write_ray_query_get_vertex_positions",
+   "src/back/spv/ray/query.rs::write_ray_query_proceed",
+   "src/back/spv/writer.rs::generate_workgroup_vars_init_block",
+   "src/back/spv/writer.rs::write_function",
+   "src/back/spv/writer.rs::write_global_variable",
+   "src/back/spv/writer.rs::write_varying"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-7",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "unit_regular_star (matplotlib/path.py, line 815)",
+  "want": [
+   "matplotlib/hatch.py::__init__",
+   "matplotlib/markers.py::_set_star",
+   "matplotlib/markers.py::_set_tuple_marker",
+   "matplotlib/path.py::unit_regular_asterisk",
+   "matplotlib/tests/test_artist.py::test_clipping",
+   "matplotlib/tests/test_backend_cairo.py::test_patch_alpha_coloring",
+   "matplotlib/tests/test_bbox_tight.py::test_bbox_inches_tight_clipping",
+   "matplotlib/tests/test_determinism.py::_save_figure",
+   "matplotlib/tests/test_patches.py::test_clip_to_bbox",
+   "matplotlib/tests/test_patches.py::test_patch_alpha_coloring",
+   "matplotlib/tests/test_patches.py::test_patch_alpha_override",
+   "matplotlib/tests/test_patches.py::test_patch_custom_linestyle",
+   "matplotlib/tests/test_patches.py::test_patch_linestyle_accents"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-7",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "asbool (sqlalchemy/util/langhelpers.py, line 1332)",
+  "want": [
+   "sqlalchemy/connectors/aioodbc.py::connect",
+   "sqlalchemy/connectors/aioodbc.py::get_pool_class",
+   "sqlalchemy/connectors/pyodbc.py::create_connect_args",
+   "sqlalchemy/dialects/mysql/aiomysql.py::connect",
+   "sqlalchemy/dialects/mysql/aiomysql.py::get_pool_class",
+   "sqlalchemy/dialects/mysql/asyncmy.py::connect",
+   "sqlalchemy/dialects/mysql/asyncmy.py::get_pool_class",
+   "sqlalchemy/dialects/oracle/oracledb.py::connect",
+   "sqlalchemy/dialects/oracle/oracledb.py::get_pool_class",
+   "sqlalchemy/dialects/postgresql/asyncpg.py::connect",
+   "sqlalchemy/dialects/postgresql/asyncpg.py::get_pool_class",
+   "sqlalchemy/dialects/postgresql/psycopg.py::connect",
+   "sqlalchemy/dialects/postgresql/psycopg.py::get_pool_class",
+   "sqlalchemy/dialects/sqlite/aiosqlite.py::connect",
+   "sqlalchemy/engine/create.py::create_engine",
+   "sqlalchemy/testing/config.py::__init__",
+   "sqlalchemy/util/langhelpers.py::bool_or_str",
+   "sqlalchemy/util/langhelpers.py::coerce_kw_type"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-8",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "call (src/proc/namer.rs, line 177)",
+  "want": [
+   "src/back/continue_forward.rs::enter_switch",
+   "src/back/glsl/writer.rs::write_stmt",
+   "src/back/hlsl/help.rs::write_wrapped_sampler_buffer",
+   "src/back/hlsl/mesh_shader.rs::write_ep_mesh_output_indices",
+   "src/back/hlsl/mesh_shader.rs::write_mesh_shader_wrapper",
+   "src/back/hlsl/mesh_shader.rs::write_task_shader_wrapper",
+   "src/back/hlsl/writer.rs::gen_force_bounded_loop_statements",
+   "src/back/hlsl/writer.rs::write_function",
+   "src/back/hlsl/writer.rs::write_interface_struct",
+   "src/back/hlsl/writer.rs::write_stmt",
+   "src/back/msl/mesh_shader.rs::write_mesh_output_types",
+   "src/back/msl/mesh_shader.rs::write_wrapper_function",
+   "src/back/msl/writer.rs::gen_force_bounded_loop_statements",
+   "src/back/msl/writer.rs::put_block",
+   "src/back/msl/writer.rs::put_locals",
+   "src/back/msl/writer.rs::put_return_value",
+   "src/back/msl/writer.rs::write_functions",
+   "src/back/msl/writer.rs::write_unpacking_function",
+   "src/back/wgsl/writer.rs::write_stmt",
+   "src/proc/namer.rs::call_or",
+   "src/proc/namer.rs::reset",
+   "src/proc/namer.rs::test"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-8",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "_half_fill (matplotlib/markers.py, line 508)",
+  "want": [
+   "matplotlib/markers.py::_set_circle",
+   "matplotlib/markers.py::_set_diamond",
+   "matplotlib/markers.py::_set_hexagon1",
+   "matplotlib/markers.py::_set_hexagon2",
+   "matplotlib/markers.py::_set_octagon",
+   "matplotlib/markers.py::_set_pentagon",
+   "matplotlib/markers.py::_set_plus_filled",
+   "matplotlib/markers.py::_set_square",
+   "matplotlib/markers.py::_set_star",
+   "matplotlib/markers.py::_set_triangle",
+   "matplotlib/markers.py::_set_x_filled"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-sqlalchemy-8",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/sqlalchemy",
+  "q": "_prepared_index_name (sqlalchemy/sql/compiler.py, line 6784)",
+  "want": [
+   "sqlalchemy/dialects/mssql/base.py::visit_create_index",
+   "sqlalchemy/dialects/mssql/base.py::visit_drop_index",
+   "sqlalchemy/dialects/mysql/base.py::visit_create_index",
+   "sqlalchemy/dialects/mysql/base.py::visit_drop_index",
+   "sqlalchemy/dialects/oracle/base.py::visit_create_index",
+   "sqlalchemy/dialects/postgresql/base.py::visit_create_index",
+   "sqlalchemy/dialects/postgresql/base.py::visit_drop_index",
+   "sqlalchemy/dialects/sqlite/base.py::visit_create_index",
+   "sqlalchemy/sql/compiler.py::visit_create_index",
+   "sqlalchemy/sql/compiler.py::visit_drop_index"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-naga-9",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/naga",
+  "q": "function_call (src/back/spv/instructions.rs, line 622)",
+  "want": [
+   "src/back/spv/block.rs::cache_expression_value",
+   "src/back/spv/block.rs::maybe_write_uniform_matcx2_dynamic_access",
+   "src/back/spv/block.rs::write_block",
+   "src/back/spv/block.rs::write_checked_load",
+   "src/back/spv/mesh_shader.rs::write_mesh_shader_wrapper",
+   "src/back/spv/mesh_shader.rs::write_task_shader_wrapper",
+   "src/back/spv/ray/pipeline.rs::write_ray_tracing_pipeline_function",
+   "src/back/spv/ray/query.rs::write_ray_query_function",
+   "src/back/spv/ray/query.rs::write_ray_query_return_vertex_position",
+   "src/back/spv/writer.rs::write_wrapped_convert_from_std140_compat_type"
+  ],
+  "pilot": false
+ },
+ {
+  "id": "many-matplotlib-9",
+  "kind": "callers",
+  "group": "many",
+  "dir": "r10/matplotlib",
+  "q": "from_bounds (matplotlib/transforms.py, line 797)",
+  "want": [
+   "matplotlib/_tight_bbox.py::adjust_bbox",
+   "matplotlib/axes/_base.py::__call__",
+   "matplotlib/axes/_base.py::__init__",
+   "matplotlib/axes/_base.py::_set_position",
+   "matplotlib/backends/backend_agg.py::__init__",
+   "matplotlib/figure.py::__init__",
+   "matplotlib/inset.py::_update_connectors",
+   "matplotlib/legend.py::_find_best_position",
+   "matplotlib/legend.py::_findoffset",
+   "matplotlib/legend.py::set_bbox_to_anchor",
+   "matplotlib/offsetbox.py::_compat_get_offset",
+   "matplotlib/offsetbox.py::_get_bbox_and_child_offsets",
+   "matplotlib/offsetbox.py::get_bbox",
+   "matplotlib/offsetbox.py::get_offset",
+   "matplotlib/offsetbox.py::set_bbox_to_anchor",
+   "matplotlib/patches.py::get_bbox",
+   "matplotlib/tests/test_axes.py::test_displaced_spine",
+   "matplotlib/tests/test_axes.py::test_minor_accountedfor",
+   "matplotlib/tests/test_axes.py::test_nodecorator",
+   "matplotlib/tests/test_axes.py::test_normal_axes",
+   "matplotlib/tests/test_axes.py::test_tickdirs",
+   "matplotlib/text.py::_get_layout",
+   "matplotlib/text.py::get_window_extent"
+  ],
+  "pilot": false
+ }
+]

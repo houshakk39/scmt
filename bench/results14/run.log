@@ -1,0 +1,200 @@
+solo    right 43/58 | found 530/588 wrong 53 | forgiving 44 | no answer 0 | sec 16 | written/time 63.0 tok/s | written per question 909 | peak card 1642 MiB
+spec    right 38/58 | found 465/588 wrong 103 | forgiving 38 | no answer 1 | sec 21 | written/time 46.9 tok/s | written per question 912 | peak card 2658 MiB
+plain   right 42/58 | found 490/588 wrong 62 | forgiving 43 | no answer 1 | sec 16 | written/time 63.8 tok/s | written per question 893 | peak card 1848 MiB
+ollama  right 31/58 | found 387/588 wrong 240 | forgiving 35 | no answer 1 | sec 36 | written/time 26.9 tok/s | written per question 927 | peak card 2886 MiB
+
+00:42:19 disk free MB 8556
+01:02:00 model ready, disk free MB 5811
+01:02:00 == check 2b-off 32768
+  wrong     2b-off demo                   found 0/3 wrong 3 written 63 2.0 s, 69.8 tok/s, drafts kept None/None, card 1632 MiB
+  right     2b-off demo                   found 3/3 wrong 0 written 66 1.0 s, 70.1 tok/s, drafts kept None/None, card 1644 MiB
+01:02:05 == check 4b-solo 32768
+  right     4b-solo demo                   found 3/3 wrong 0 written 66 4.6 s, 34.0 tok/s, drafts kept None/None, card 3378 MiB
+  right     4b-solo demo                   found 3/3 wrong 0 written 66 2.0 s, 34.1 tok/s, drafts kept None/None, card 3386 MiB
+01:02:15 == check 4b-spec 16384
+01:02:19 4b-spec 16384 does not fit or fails: 4b-spec: the server stopped, see work/server13-4b-spec.log
+01:02:19 == check 4b-spec 8192
+  right     4b-spec demo                   found 3/3 wrong 0 written 66 5.0 s, 34.3 tok/s, drafts kept 45/51, card 3662 MiB
+  right     4b-spec demo                   found 3/3 wrong 0 written 66 2.0 s, 34.9 tok/s, drafts kept 45/51, card 3684 MiB
+01:02:31 fits: {'2b-off': 32768, '4b-solo': 32768, '4b-spec': 8192}
+01:02:31 == run 2b-off 32768 load 0.51220703125
+  right     2b-off common-tokio-1         found 2/2 wrong 0 written 133 3.5 s, 69.2 tok/s, drafts kept None/None, card 1638 MiB
+  wrong     2b-off common-naga-1          found 2/2 wrong 2 written 69 2.3 s, 69.9 tok/s, drafts kept None/None, card 1638 MiB
+  right     2b-off common-matplotlib-1    found 8/8 wrong 0 written 547 12.3 s, 68.7 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-sqlalchemy-1    found 6/6 wrong 1 written 192 5.6 s, 68.9 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-tokio-2         found 2/2 wrong 5 written 679 11.7 s, 68.0 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-naga-2          found 3/3 wrong 1 written 95 3.0 s, 69.2 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-matplotlib-2    found 2/2 wrong 0 written 65 4.4 s, 69.6 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-tokio-3         found 2/2 wrong 0 written 74 2.0 s, 69.3 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-naga-3          found 0/2 wrong 1 written 40 1.7 s, 70.4 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-matplotlib-3    found 0/4 wrong 5 written 451 10.7 s, 68.8 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-sqlalchemy-3    found 6/6 wrong 1 written 312 7.3 s, 68.7 tok/s, drafts kept None/None, card 1646 MiB
+  NO ANSWER 2b-off common-naga-4          found 0/12 wrong 0 written 3237 51.6 s, 66.9 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-matplotlib-4    found 2/2 wrong 0 written 214 7.0 s, 68.9 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-sqlalchemy-4    found 6/6 wrong 1 written 121 4.4 s, 69.2 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-tokio-5         found 14/15 wrong 3 written 196 4.4 s, 68.4 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-naga-5          found 2/2 wrong 0 written 209 4.8 s, 69.2 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-sqlalchemy-5    found 2/2 wrong 1 written 80 3.8 s, 69.3 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-tokio-6         found 2/2 wrong 8 written 136 3.5 s, 68.7 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-naga-6          found 3/3 wrong 0 written 71 2.3 s, 69.3 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-sqlalchemy-6    found 8/8 wrong 0 written 149 4.9 s, 69.0 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-tokio-7         found 2/2 wrong 0 written 438 7.7 s, 68.3 tok/s, drafts kept None/None, card 1646 MiB
+  NO ANSWER 2b-off common-naga-7          found 0/6 wrong 0 written 2161 34.4 s, 69.1 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-sqlalchemy-7    found 11/11 wrong 0 written 206 6.0 s, 68.6 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-tokio-8         found 2/2 wrong 0 written 57 1.8 s, 69.6 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off common-naga-8          found 2/2 wrong 1 written 63 2.1 s, 69.5 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-tokio-9         found 2/2 wrong 0 written 55 1.7 s, 69.7 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-naga-9          found 2/2 wrong 0 written 241 5.2 s, 69.2 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off common-tokio-10        found 2/2 wrong 0 written 128 2.8 s, 69.0 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off many-tokio-1           found 10/10 wrong 0 written 341 6.9 s, 68.8 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off many-naga-1            found 13/13 wrong 0 written 544 9.8 s, 68.1 tok/s, drafts kept None/None, card 1646 MiB
+  wrong     2b-off many-matplotlib-1      found 17/18 wrong 1 written 260 7.8 s, 68.4 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off many-sqlalchemy-1      found 10/10 wrong 0 written 395 8.6 s, 68.5 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off many-tokio-2           found 18/18 wrong 0 written 902 15.2 s, 67.5 tok/s, drafts kept None/None, card 1646 MiB
+  right     2b-off many-naga-2            found 17/17 wrong 0 written 280 6.1 s, 68.1 tok/s, drafts kept None/None, card 1648 MiB
+  NO ANSWER 2b-off many-matplotlib-2      found 0/10 wrong 0 written 1035 20.4 s, 68.0 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-sqlalchemy-2      found 11/11 wrong 0 written 192 5.7 s, 68.6 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-tokio-3           found 32/32 wrong 0 written 1505 25.9 s, 67.6 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-naga-3            found 0/12 wrong 5 written 2072 34.4 s, 68.9 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-matplotlib-3      found 0/10 wrong 10 written 476 10.7 s, 68.2 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-sqlalchemy-3      found 15/15 wrong 0 written 285 7.4 s, 68.2 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-tokio-4           found 12/12 wrong 0 written 991 17.0 s, 67.5 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-naga-4            found 24/24 wrong 0 written 398 8.2 s, 67.1 tok/s, drafts kept None/None, card 1648 MiB
+  NO ANSWER 2b-off many-matplotlib-4      found 0/11 wrong 0 written 800 16.5 s, 68.1 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-sqlalchemy-4      found 13/13 wrong 0 written 510 10.6 s, 67.7 tok/s, drafts kept None/None, card 1648 MiB
+  NO ANSWER 2b-off many-naga-5            found 0/33 wrong 0 written 2390 39.8 s, 67.0 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-matplotlib-5      found 12/12 wrong 0 written 450 10.6 s, 67.8 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-sqlalchemy-5      found 10/10 wrong 0 written 361 8.5 s, 67.8 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-naga-6            found 19/19 wrong 1 written 370 7.6 s, 67.5 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-matplotlib-6      found 12/12 wrong 0 written 436 10.4 s, 67.8 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-sqlalchemy-6      found 23/26 wrong 3 written 451 10.4 s, 67.3 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-naga-7            found 13/13 wrong 0 written 739 12.8 s, 67.4 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-matplotlib-7      found 13/13 wrong 0 written 192 6.7 s, 68.2 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-sqlalchemy-7      found 12/18 wrong 0 written 708 14.0 s, 67.2 tok/s, drafts kept None/None, card 1648 MiB
+  NO ANSWER 2b-off many-naga-8            found 0/22 wrong 0 written 4355 70.9 s, 66.8 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-matplotlib-8      found 11/11 wrong 1 written 179 6.6 s, 68.2 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-sqlalchemy-8      found 0/10 wrong 2 written 863 16.5 s, 67.8 tok/s, drafts kept None/None, card 1648 MiB
+  right     2b-off many-naga-9            found 10/10 wrong 0 written 319 6.3 s, 67.9 tok/s, drafts kept None/None, card 1648 MiB
+  wrong     2b-off many-matplotlib-9      found 22/23 wrong 0 written 1644 30.1 s, 66.9 tok/s, drafts kept None/None, card 1648 MiB
+01:13:49 == run 4b-solo 32768 load 1.103515625
+  right     4b-solo common-tokio-1         found 2/2 wrong 0 written 57 5.0 s, 33.8 tok/s, drafts kept None/None, card 3378 MiB
+  right     4b-solo common-naga-1          found 2/2 wrong 0 written 52 3.6 s, 33.8 tok/s, drafts kept None/None, card 3378 MiB
+  wrong     4b-solo common-matplotlib-1    found 0/8 wrong 1 written 43 6.2 s, 34.0 tok/s, drafts kept None/None, card 3378 MiB
+  wrong     4b-solo common-sqlalchemy-1    found 6/6 wrong 1 written 192 9.7 s, 33.3 tok/s, drafts kept None/None, card 3380 MiB
+  right     4b-solo common-tokio-2         found 2/2 wrong 0 written 57 5.2 s, 33.5 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-2          found 3/3 wrong 0 written 77 5.4 s, 33.6 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-matplotlib-2    found 2/2 wrong 0 written 63 6.1 s, 33.8 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-tokio-3         found 2/2 wrong 0 written 58 3.4 s, 33.7 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-3          found 2/2 wrong 0 written 56 3.4 s, 33.9 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-matplotlib-3    found 4/4 wrong 0 written 85 7.0 s, 33.6 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-sqlalchemy-3    found 6/6 wrong 0 written 107 7.1 s, 33.5 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-4          found 12/12 wrong 0 written 189 9.6 s, 33.1 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-matplotlib-4    found 2/2 wrong 0 written 58 6.0 s, 33.8 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-sqlalchemy-4    found 6/6 wrong 0 written 107 6.7 s, 33.5 tok/s, drafts kept None/None, card 3382 MiB
+  wrong     4b-solo common-tokio-5         found 14/15 wrong 0 written 210 9.5 s, 33.1 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-5          found 2/2 wrong 0 written 55 3.6 s, 33.8 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-sqlalchemy-5    found 2/2 wrong 0 written 64 5.2 s, 33.7 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-tokio-6         found 2/2 wrong 0 written 85 5.5 s, 33.4 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-6          found 3/3 wrong 0 written 71 4.1 s, 33.6 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-sqlalchemy-6    found 8/8 wrong 0 written 149 8.3 s, 33.4 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-tokio-7         found 2/2 wrong 0 written 85 5.1 s, 33.6 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-7          found 6/6 wrong 0 written 120 6.0 s, 33.5 tok/s, drafts kept None/None, card 3382 MiB
+  wrong     4b-solo common-sqlalchemy-7    found 11/11 wrong 1 written 220 11.1 s, 33.2 tok/s, drafts kept None/None, card 3382 MiB
+  wrong     4b-solo common-tokio-8         found 2/2 wrong 1 written 71 3.9 s, 33.7 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-naga-8          found 2/2 wrong 0 written 55 3.5 s, 33.9 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-tokio-9         found 2/2 wrong 0 written 55 3.1 s, 33.9 tok/s, drafts kept None/None, card 3382 MiB
+  wrong     4b-solo common-naga-9          found 2/2 wrong 1 written 67 3.9 s, 33.7 tok/s, drafts kept None/None, card 3382 MiB
+  right     4b-solo common-tokio-10        found 2/2 wrong 0 written 57 3.4 s, 33.8 tok/s, drafts kept None/None, card 3390 MiB
+  right     4b-solo many-tokio-1           found 10/10 wrong 0 written 155 6.9 s, 33.4 tok/s, drafts kept None/None, card 3390 MiB
+  wrong     4b-solo many-naga-1            found 13/13 wrong 1 written 253 11.0 s, 33.1 tok/s, drafts kept None/None, card 3390 MiB
+  wrong     4b-solo many-matplotlib-1      found 18/18 wrong 1 written 270 13.7 s, 33.1 tok/s, drafts kept None/None, card 3390 MiB
+  right     4b-solo many-sqlalchemy-1      found 10/10 wrong 0 written 147 8.4 s, 33.4 tok/s, drafts kept None/None, card 3390 MiB
+  wrong     4b-solo many-tokio-2           found 18/18 wrong 1 written 350 14.6 s, 32.8 tok/s, drafts kept None/None, card 3390 MiB
+  right     4b-solo many-naga-2            found 17/17 wrong 0 written 280 12.5 s, 32.9 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-matplotlib-2      found 10/10 wrong 0 written 169 10.7 s, 33.1 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-sqlalchemy-2      found 11/11 wrong 0 written 192 10.0 s, 33.3 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-tokio-3           found 32/32 wrong 0 written 452 18.7 s, 32.6 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-3            found 12/12 wrong 0 written 224 10.6 s, 33.0 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-matplotlib-3      found 9/10 wrong 1 written 168 10.2 s, 33.3 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-sqlalchemy-3      found 15/15 wrong 0 written 285 13.4 s, 33.1 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-tokio-4           found 12/12 wrong 1 written 207 9.1 s, 33.2 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-4            found 24/24 wrong 0 written 398 16.8 s, 32.7 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-matplotlib-4      found 10/11 wrong 1 written 182 10.6 s, 33.3 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-sqlalchemy-4      found 13/13 wrong 1 written 240 11.7 s, 33.1 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-5            found 33/33 wrong 0 written 480 20.1 s, 32.6 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-matplotlib-5      found 12/12 wrong 0 written 211 11.7 s, 33.2 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-sqlalchemy-5      found 10/10 wrong 0 written 191 10.6 s, 33.2 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-6            found 19/19 wrong 0 written 359 15.2 s, 32.9 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-matplotlib-6      found 12/12 wrong 0 written 208 11.6 s, 33.2 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-sqlalchemy-6      found 23/26 wrong 3 written 451 19.9 s, 32.7 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-7            found 13/13 wrong 0 written 256 11.2 s, 33.1 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-matplotlib-7      found 13/13 wrong 0 written 192 11.1 s, 33.2 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-sqlalchemy-7      found 17/18 wrong 1 written 385 17.2 s, 32.9 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-8            found 22/22 wrong 0 written 323 16.4 s, 32.5 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-matplotlib-8      found 11/11 wrong 0 written 167 10.1 s, 33.4 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-sqlalchemy-8      found 10/10 wrong 0 written 193 10.0 s, 33.3 tok/s, drafts kept None/None, card 3392 MiB
+  right     4b-solo many-naga-9            found 10/10 wrong 0 written 178 8.4 s, 33.2 tok/s, drafts kept None/None, card 3392 MiB
+  wrong     4b-solo many-matplotlib-9      found 22/23 wrong 0 written 372 18.0 s, 32.8 tok/s, drafts kept None/None, card 3392 MiB
+01:22:54 == run 4b-spec 8192 load 1.44287109375
+  right     4b-spec common-tokio-1         found 2/2 wrong 0 written 57 5.5 s, 32.5 tok/s, drafts kept 40/45, card 3662 MiB
+  right     4b-spec common-naga-1          found 2/2 wrong 0 written 52 3.8 s, 34.1 tok/s, drafts kept 37/42, card 3662 MiB
+  wrong     4b-spec common-matplotlib-1    found 8/8 wrong 1 written 178 9.9 s, 37.9 tok/s, drafts kept 133/135, card 3676 MiB
+  wrong     4b-spec common-sqlalchemy-1    found 6/6 wrong 1 written 192 9.5 s, 37.7 tok/s, drafts kept 143/147, card 3678 MiB
+  right     4b-spec common-tokio-2         found 2/2 wrong 0 written 57 5.8 s, 32.0 tok/s, drafts kept 39/48, card 3694 MiB
+  right     4b-spec common-naga-2          found 3/3 wrong 0 written 77 5.6 s, 36.0 tok/s, drafts kept 55/60, card 3694 MiB
+  right     4b-spec common-matplotlib-2    found 2/2 wrong 0 written 63 6.3 s, 33.3 tok/s, drafts kept 44/51, card 3694 MiB
+  right     4b-spec common-tokio-3         found 2/2 wrong 0 written 58 3.7 s, 32.5 tok/s, drafts kept 40/48, card 3694 MiB
+  right     4b-spec common-naga-3          found 2/2 wrong 0 written 56 3.6 s, 33.1 tok/s, drafts kept 38/45, card 3694 MiB
+  right     4b-spec common-matplotlib-3    found 4/4 wrong 0 written 85 7.1 s, 35.7 tok/s, drafts kept 62/66, card 3694 MiB
+  right     4b-spec common-sqlalchemy-3    found 6/6 wrong 0 written 107 7.3 s, 34.9 tok/s, drafts kept 76/84, card 3694 MiB
+  right     4b-spec common-naga-4          found 12/12 wrong 0 written 224 10.4 s, 37.8 tok/s, drafts kept 165/171, card 3694 MiB
+  right     4b-spec common-matplotlib-4    found 2/2 wrong 0 written 59 6.1 s, 37.6 tok/s, drafts kept 44/45, card 3694 MiB
+  right     4b-spec common-sqlalchemy-4    found 6/6 wrong 0 written 101 6.5 s, 36.2 tok/s, drafts kept 72/78, card 3694 MiB
+  wrong     4b-spec common-tokio-5         found 14/15 wrong 0 written 210 9.4 s, 36.2 tok/s, drafts kept 151/162, card 3694 MiB
+  right     4b-spec common-naga-5          found 2/2 wrong 0 written 55 3.7 s, 37.3 tok/s, drafts kept 40/42, card 3694 MiB
+  right     4b-spec common-sqlalchemy-5    found 2/2 wrong 0 written 64 5.3 s, 33.6 tok/s, drafts kept 45/51, card 3694 MiB
+  right     4b-spec common-tokio-6         found 2/2 wrong 0 written 85 5.9 s, 34.8 tok/s, drafts kept 63/66, card 3694 MiB
+  right     4b-spec common-naga-6          found 3/3 wrong 0 written 71 4.2 s, 38.0 tok/s, drafts kept 51/54, card 3694 MiB
+  right     4b-spec common-sqlalchemy-6    found 8/8 wrong 0 written 149 8.1 s, 38.1 tok/s, drafts kept 109/114, card 3694 MiB
+  wrong     4b-spec common-tokio-7         found 0/2 wrong 4 written 73 5.0 s, 36.0 tok/s, drafts kept 52/57, card 3694 MiB
+  wrong     4b-spec common-naga-7          found 6/6 wrong 1 written 121 5.9 s, 37.6 tok/s, drafts kept 89/93, card 3694 MiB
+  right     4b-spec common-sqlalchemy-7    found 11/11 wrong 0 written 206 10.3 s, 37.7 tok/s, drafts kept 151/156, card 3694 MiB
+  wrong     4b-spec common-tokio-8         found 2/2 wrong 1 written 71 4.1 s, 34.1 tok/s, drafts kept 52/57, card 3694 MiB
+  right     4b-spec common-naga-8          found 2/2 wrong 0 written 55 3.6 s, 34.2 tok/s, drafts kept 38/42, card 3694 MiB
+  right     4b-spec common-tokio-9         found 2/2 wrong 0 written 55 3.4 s, 32.4 tok/s, drafts kept 38/45, card 3694 MiB
+  wrong     4b-spec common-naga-9          found 2/2 wrong 1 written 67 4.0 s, 34.9 tok/s, drafts kept 48/54, card 3694 MiB
+  right     4b-spec common-tokio-10        found 2/2 wrong 0 written 57 3.3 s, 38.6 tok/s, drafts kept 41/42, card 3694 MiB
+  not counted: 4b-spec many-tokio-1 URLError
+  not counted: 4b-spec many-naga-1 URLError
+  not counted: 4b-spec many-matplotlib-1 URLError
+  not counted: 4b-spec many-sqlalchemy-1 URLError
+  not counted: 4b-spec many-tokio-2 URLError
+  not counted: 4b-spec many-naga-2 URLError
+  not counted: 4b-spec many-matplotlib-2 URLError
+  not counted: 4b-spec many-sqlalchemy-2 URLError
+  not counted: 4b-spec many-tokio-3 URLError
+  not counted: 4b-spec many-naga-3 URLError
+  not counted: 4b-spec many-matplotlib-3 URLError
+  not counted: 4b-spec many-sqlalchemy-3 URLError
+  not counted: 4b-spec many-tokio-4 URLError
+  not counted: 4b-spec many-naga-4 URLError
+  not counted: 4b-spec many-matplotlib-4 URLError
+  not counted: 4b-spec many-sqlalchemy-4 URLError
+  not counted: 4b-spec many-naga-5 URLError
+  not counted: 4b-spec many-matplotlib-5 URLError
+  not counted: 4b-spec many-sqlalchemy-5 URLError
+  not counted: 4b-spec many-naga-6 URLError
+  not counted: 4b-spec many-matplotlib-6 URLError
+  not counted: 4b-spec many-sqlalchemy-6 URLError
+  not counted: 4b-spec many-naga-7 URLError
+  not counted: 4b-spec many-matplotlib-7 URLError
+  not counted: 4b-spec many-sqlalchemy-7 URLError
+  not counted: 4b-spec many-naga-8 URLError
+  not counted: 4b-spec many-matplotlib-8 URLError
+  not counted: 4b-spec many-sqlalchemy-8 URLError
+  not counted: 4b-spec many-naga-9 URLError
+  not counted: 4b-spec many-matplotlib-9 URLError
+01:29:42 == most context
+01:29:45 4b-solo 65536 does not fit or fails: 4b-solo: the server stopped, see work/server13-4b-solo.log
+01:29:49 4b-spec 16384 does not fit or fails: 4b-spec: the server stopped, see work/server13-4b-spec.log
+exit 0

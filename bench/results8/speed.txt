@@ -1,0 +1,28 @@
+large command new7 median 1274 ms, slowest 1357 ms
+large command r8b median 1186 ms, slowest 1234 ms
+large command r8c median 1223 ms, slowest 1250 ms
+large command r8d median 1220 ms, slowest 1331 ms
+large server new7 median 337 ms, slowest 385 ms
+large server r8b median 248 ms, slowest 258 ms
+large server r8c median 274 ms, slowest 295 ms
+large server r8d median 277 ms, slowest 296 ms
+small command new7 median 140 ms, slowest 216 ms
+small command r8b median 139 ms, slowest 148 ms
+small command r8c median 163 ms, slowest 177 ms
+small command r8d median 177 ms, slowest 199 ms
+small server new7 median 25 ms, slowest 28 ms
+small server r8b median 23 ms, slowest 39 ms
+small server r8c median 42 ms, slowest 49 ms
+small server r8d median 54 ms, slowest 62 ms
+small peak RAM new7 45.2 MB
+small peak RAM r8b 31.2 MB
+small peak RAM r8c 41.9 MB
+small peak RAM r8d 48.3 MB
+large peak RAM new7 146.8 MB
+large peak RAM r8b 126.7 MB
+large peak RAM r8c 141.0 MB
+large peak RAM r8d 150.5 MB
+size new7 40939912
+size r8b 18433512
+size r8c 27600232
+size r8d 35999944

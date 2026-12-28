@@ -1,0 +1,4 @@
+work/new3/handlebars: 50 edits {'move': 2, 'double': 8, 'delete': 6, 'macro': 8, 'add': 4, 'doc': 5, 'touch': 5, 'cut': 3, 'rename': 6, 'call': 3}, different answers 0
+work/new3/bs4: 50 edits {'delete': 7, 'add': 5, 'cut': 5, 'doc': 7, 'call': 8, 'touch': 5, 'move': 3, 'double': 3, 'rename': 5, 'macro': 2}, different answers 0
+work/r5/cpp/pugixml: 50 edits {'move': 4, 'cut': 7, 'double': 7, 'touch': 2, 'macro': 7, 'delete': 6, 'rename': 4, 'call': 4, 'add': 6, 'doc': 3}, different answers 0
+total: 3750 answers compared, 0 different

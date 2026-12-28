@@ -1,0 +1,22 @@
+jsoncpp 114
+   54 test inside a test macro SILENT
+   34 test inside a test macro warned
+   22 library other warned
+   2 test other SILENT
+   1 library other SILENT
+   1 test other warned
+   library: [(('src/lib_json/json_value.cpp', 'Json::Value::isAllocated'), 7), (('src/lib_json/json_value.cpp', 'Json::Value::nullSingleton'), 4), (('src/lib_json/json_valueiterator.inl', 'Json::Value::CZString::data'), 2), (('src/lib_json/json_value.cpp', 'Json::Value::setIsAllocated'), 2), (('src/lib_json/json_value.cpp', 'Json::Value::setType'), 2), (('src/lib_json/json_value.cpp', 'Json::Value::isNull'), 1), (('src/lib_json/json_value.cpp', 'Json::Value::CZString::data'), 1)]
+yamlcpp 1689
+   943 test inside a test macro SILENT
+   665 test inside a test macro warned
+   42 library other warned
+   38 library other SILENT
+   1 test other warned
+   library: [(('include/yaml-cpp/node/convert.h', 'YAML::Node::Scalar'), 10), (('include/yaml-cpp/node/convert.h', 'YAML::conversion::ConvertStreamTo'), 10), (('include/yaml-cpp/node/convert.h', 'YAML::Node::Type'), 10), (('include/yaml-cpp/node/convert.h', 'YAML::Node::as'), 7), (('include/yaml-cpp/node/convert.h', 'YAML::conversion::inner_encode'), 5), (('src/scantag.cpp', 'YAML::RegEx::Match'), 3), (('src/scantoken.cpp', 'YAML::RegEx::Matches'), 3)]
+leveldb 451
+   198 test inside a test macro SILENT
+   131 library other warned
+   92 test inside a test macro warned
+   27 test other warned
+   3 test other SILENT
+   library: [(('db/db_impl.cc', 'leveldb::port::Mutex::AssertHeld'), 12), (('db/db_impl.cc', 'leveldb::port::Mutex::Lock'), 11), (('db/db_impl.cc', 'leveldb::port::Mutex::Unlock'), 11), (('db/db_impl.cc', 'leveldb::VersionSet::current'), 7), (('db/db_impl.cc', 'leveldb::VersionSet::LastSequence'), 6), (('db/db_impl.cc', 'leveldb::Status::ok'), 5), (('util/env_posix.cc', 'leveldb::port::Mutex::Lock'), 4)]

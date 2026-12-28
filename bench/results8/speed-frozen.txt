@@ -1,0 +1,14 @@
+large command new7 median 1275 ms, slowest 1340 ms
+large command new8 median 1219 ms, slowest 1306 ms
+large server new7 median 337 ms, slowest 379 ms
+large server new8 median 241 ms, slowest 256 ms
+small command new7 median 141 ms, slowest 166 ms
+small command new8 median 161 ms, slowest 179 ms
+small server new7 median 24 ms, slowest 26 ms
+small server new8 median 9 ms, slowest 18 ms
+small peak RAM new7 45.3 MB
+small peak RAM new8 42.0 MB
+large peak RAM new7 146.6 MB
+large peak RAM new8 141.0 MB
+size new7 40939912
+size new8 27594376

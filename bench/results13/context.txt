@@ -1,0 +1,12 @@
+plain context 65536: starts and answers yes, card 2252 MiB
+plain context 131072: starts and answers yes, card 3084 MiB
+plain context 196608: starts and answers no, card 64 MiB
+solo context 65536: starts and answers yes, card 1872 MiB
+solo context 131072: starts and answers yes, card 2342 MiB
+solo context 196608: starts and answers yes, card 2814 MiB
+solo context 262144: starts and answers yes, card 3284 MiB
+spec context 65536: starts and answers yes, card 3290 MiB
+spec context 131072: starts and answers no, card 64 MiB
+ollama context 4096: qwen3.5:2b 0689d44085e0 2.5 GB 11%/89% CPU/GPU 4096 llamacpp 4 minutes from now 
+ollama context 8192: qwen3.5:2b 0689d44085e0 2.5 GB 14%/86% CPU/GPU 8192 llamacpp 4 minutes from now 
+ollama context 32768: qwen3.5:2b 0689d44085e0 2.9 GB 25%/75% CPU/GPU 32768 llamacpp 4 minutes from now 

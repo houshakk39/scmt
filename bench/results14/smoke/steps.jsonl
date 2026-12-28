@@ -1,0 +1,6 @@
+{"run": "2b-off|demo|scmt|0", "ctx": 32768, "tin": 476, "tout": 63, "as_text": 0, "sec": 1.9, "write": 69.8, "drafted": null, "kept": null, "cut": false}
+{"run": "2b-off|demo|scmt|0", "ctx": 32768, "tin": 476, "tout": 66, "as_text": 0, "sec": 1.0, "write": 70.1, "drafted": null, "kept": null, "cut": false}
+{"run": "4b-solo|demo|scmt|0", "ctx": 32768, "tin": 476, "tout": 66, "as_text": 0, "sec": 4.6, "write": 34.0, "drafted": null, "kept": null, "cut": false}
+{"run": "4b-solo|demo|scmt|0", "ctx": 32768, "tin": 476, "tout": 66, "as_text": 0, "sec": 2.0, "write": 34.1, "drafted": null, "kept": null, "cut": false}
+{"run": "4b-spec|demo|scmt|0", "ctx": 8192, "tin": 476, "tout": 66, "as_text": 0, "sec": 5.0, "write": 34.3, "drafted": 51, "kept": 45, "cut": false}
+{"run": "4b-spec|demo|scmt|0", "ctx": 8192, "tin": 476, "tout": 66, "as_text": 0, "sec": 2.0, "write": 34.9, "drafted": 51, "kept": 45, "cut": false}

@@ -1,0 +1,4 @@
+re2 https://github.com/google/re2/archive/refs/tags/2022-06-01.tar.gz 381032 f89c61410a072e5cbcf8c27e3a778da7d6fd2f2b5b1445cd4f4508bee946ab0f
+sqlitecpp https://github.com/SRombauts/SQLiteCpp/archive/refs/tags/3.3.1.tar.gz 2624658 71f990f9fb4b004533b6859ce40729af823b87fe691dd99ca084a7fd40db54b9
+cxxopts https://github.com/jarro2783/cxxopts/archive/refs/tags/v3.1.1.tar.gz 101548 523175f792eb0ff04f9e653c90746c12655f10cb70f1d5e6d6d9491420298a08
+benchmark https://github.com/google/benchmark/archive/refs/tags/v1.8.3.tar.gz 250206 6bc180a57d23d4d9515519f92b0c83d61b05b5bab188961f36ac7b06b0d9e9ce

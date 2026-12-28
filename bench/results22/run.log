@@ -1,0 +1,182 @@
+180 of 196 runs to do | spent so far $0.0205 of $0.64
+  right     scmt find-walkdir-4           steps  4 out    369 bad 0 $0.0003 5.5 s
+  right     scmt find-walkdir-3           steps  5 out    571 bad 0 $0.0004 8.1 s
+  right     text find-walkdir-3           steps  6 out    578 bad 0 $0.0006 10.9 s
+  right     text find-walkdir-4           steps  6 out    673 bad 0 $0.0006 7.8 s
+  right     scmt find-hound-1             steps  7 out   1023 bad 0 $0.0010 10.6 s
+  right     scmt find-hound-3             steps  5 out    741 bad 0 $0.0005 7.9 s
+  right     text find-hound-1             steps  6 out   1221 bad 0 $0.0010 11.0 s
+  right     text find-hound-4             steps  4 out    432 bad 0 $0.0003 4.4 s
+  right     scmt find-hound-4             steps  4 out    378 bad 0 $0.0002 5.2 s
+  right     text find-hound-3             steps  7 out    840 bad 0 $0.0005 10.2 s
+  right     scmt find-similar-1           steps  5 out    388 bad 0 $0.0004 5.3 s
+  right     text find-similar-1           steps  4 out    415 bad 0 $0.0005 5.4 s
+  right     scmt find-similar-2           steps  5 out    455 bad 0 $0.0004 6.5 s
+  right     text find-similar-2           steps  6 out    690 bad 0 $0.0005 6.7 s
+  right     scmt find-similar-4           steps  4 out    332 bad 0 $0.0003 4.9 s
+  wrong     text find-similar-4           steps  5 out    716 bad 0 $0.0007 6.3 s
+  right     text find-similar-3           steps  8 out   3033 bad 0 $0.0020 20.4 s
+  NO ANSWER scmt find-similar-3           steps 15 out   2590 bad 0 $0.0027 24.8 s
+  right     scmt find-httpx-1             steps  8 out    644 bad 0 $0.0006 10.2 s
+  right     text find-httpx-1             steps  6 out    604 bad 0 $0.0004 6.6 s
+  right     scmt find-marshmallow-1       steps  4 out    234 bad 0 $0.0003 5.0 s
+  right     text find-httpx-2             steps  7 out   1072 bad 0 $0.0007 10.2 s
+  right     scmt find-httpx-2             steps 10 out   1755 bad 0 $0.0013 15.5 s
+  right     text find-marshmallow-1       steps  5 out    645 bad 0 $0.0005 7.6 s
+  right     scmt find-marshmallow-2       steps  6 out    669 bad 0 $0.0006 8.9 s
+  right     text find-marshmallow-2       steps  5 out    502 bad 0 $0.0003 6.9 s
+  right     scmt find-marshmallow-3       steps  4 out    407 bad 0 $0.0003 5.6 s
+  right     text find-marshmallow-3       steps  3 out    312 bad 0 $0.0002 5.2 s
+  right     text find-sqlparse-1          steps  4 out    462 bad 0 $0.0005 6.1 s
+  right     scmt find-sqlparse-1          steps  7 out    617 bad 0 $0.0006 8.5 s
+  right     scmt find-sqlparse-2          steps  5 out    470 bad 0 $0.0005 6.3 s
+  wrong     scmt find-sqlparse-3          steps  3 out    304 bad 0 $0.0002 3.6 s
+  right     text find-sqlparse-2          steps  5 out    378 bad 0 $0.0003 6.3 s
+  right     text find-sqlparse-3          steps  4 out    425 bad 0 $0.0003 4.5 s
+  right     text find-sqlparse-4          steps  5 out    419 bad 0 $0.0004 5.8 s
+  right     scmt find-cjson-2             steps  3 out    197 bad 0 $0.0002 4.1 s
+  right     scmt find-cjson-3             steps  4 out    406 bad 0 $0.0004 5.7 s
+  right     text find-cjson-2             steps  5 out    467 bad 0 $0.0003 8.7 s
+  NO ANSWER scmt find-sqlparse-4          steps 15 out   1421 bad 0 $0.0011 21.2 s
+  right     scmt find-cjson-4             steps  4 out    379 bad 0 $0.0003 5.9 s
+  right     text find-cjson-3             steps  7 out    688 bad 0 $0.0006 9.6 s
+  right     text find-cjson-4             steps  3 out    270 bad 0 $0.0003 3.3 s
+  right     scmt find-zlib-1              steps  4 out    499 bad 0 $0.0004 6.0 s
+  right     scmt find-zlib-4              steps  3 out    285 bad 0 $0.0003 5.3 s
+  right     text find-zlib-4              steps  5 out    475 bad 0 $0.0007 5.2 s
+  right     text find-zlib-1              steps  7 out   1441 bad 0 $0.0013 12.9 s
+  right     scmt find-fmt-1               steps  4 out    484 bad 0 $0.0006 6.6 s
+  right     text find-fmt-1               steps  4 out    367 bad 0 $0.0003 4.4 s
+  right     scmt find-fmt-2               steps  3 out    390 bad 0 $0.0003 4.9 s
+  right     text find-fmt-2               steps  4 out    522 bad 0 $0.0006 5.2 s
+  right     text find-fmt-3               steps  4 out    596 bad 0 $0.0005 4.9 s
+  right     scmt find-fmt-4               steps  4 out    358 bad 0 $0.0004 6.1 s
+  wrong     scmt find-fmt-3               steps  6 out    925 bad 0 $0.0007 10.0 s
+  right     text find-fmt-4               steps  3 out    281 bad 0 $0.0004 3.0 s
+  right     text find-plog-1              steps  3 out    198 bad 0 $0.0002 2.9 s
+  right     scmt find-plog-1              steps  3 out    328 bad 0 $0.0002 4.2 s
+  right     scmt find-plog-2              steps  3 out    394 bad 0 $0.0004 3.8 s
+  right     scmt find-plog-4              steps  3 out    176 bad 0 $0.0002 3.1 s
+  right     text find-plog-2              steps  3 out    281 bad 0 $0.0002 4.7 s
+  right     text find-plog-4              steps  3 out    176 bad 0 $0.0004 3.5 s
+  right     scmt callers-httparse-2       steps  3 out    396 bad 0 $0.0002 3.9 s
+  right     text callers-httparse-2       steps  3 out    479 bad 0 $0.0002 4.2 s
+  right     scmt callers-semver-1         steps  5 out   1083 bad 0 $0.0007 8.3 s
+  right     text callers-semver-1         steps  5 out   1037 bad 0 $0.0005 7.3 s
+  right     text callers-semver-2         steps  5 out   1581 bad 0 $0.0009 12.3 s
+  right     scmt callers-semver-2         steps 11 out   2124 bad 0 $0.0013 17.6 s
+  right     text callers-idna-2           steps  5 out    919 bad 0 $0.0006 7.9 s
+  right     text callers-packaging-1      steps  2 out    229 bad 0 $0.0001 2.2 s
+  NO ANSWER scmt callers-idna-2           steps 15 out   2365 bad 0 $0.0020 22.5 s
+  right     scmt callers-packaging-1      steps 12 out   1684 bad 0 $0.0012 16.7 s
+  right     text callers-tomlkit-1        steps  6 out   1139 bad 0 $0.0007 7.7 s
+  right     scmt callers-tomlkit-1        steps 10 out   1816 bad 0 $0.0012 13.6 s
+  right     text callers-tomlkit-2        steps  6 out   1487 bad 0 $0.0009 10.2 s
+  right     scmt callers-gif-1            steps  6 out    886 bad 0 $0.0008 7.5 s
+  right     scmt callers-gif-2            steps  4 out    524 bad 0 $0.0004 4.8 s
+  right     text callers-gif-1            steps  5 out    757 bad 0 $0.0005 6.7 s
+  right     text callers-gif-2            steps  4 out    512 bad 0 $0.0003 5.1 s
+  right     scmt callers-tomlkit-2        steps 15 out   2757 bad 0 $0.0031 24.2 s
+  right     scmt callers-werkzeug-1       steps  8 out   1355 bad 0 $0.0014 11.1 s
+  right     text callers-werkzeug-1       steps  5 out    756 bad 0 $0.0005 6.4 s
+  right     scmt callers-werkzeug-2       steps  7 out    646 bad 0 $0.0005 7.6 s
+  right     text callers-werkzeug-2       steps  4 out    402 bad 0 $0.0002 4.9 s
+  right     scmt callers-roxmltree-2      steps  4 out    762 bad 0 $0.0006 6.5 s
+  right     text callers-roxmltree-2      steps  4 out    505 bad 0 $0.0004 6.0 s
+  wrong     scmt callers-handlebars-1     steps  5 out   1171 bad 0 $0.0006 8.4 s
+  right     scmt callers-handlebars-2     steps  5 out    856 bad 0 $0.0007 7.4 s
+  right     text callers-handlebars-1     steps  5 out   1656 bad 0 $0.0007 11.6 s
+  right     text callers-handlebars-2     steps  6 out   1726 bad 0 $0.0008 11.9 s
+  right     scmt callers-soupsieve-1      steps  8 out   1402 bad 0 $0.0008 11.9 s
+  right     text callers-soupsieve-1      steps  8 out   1442 bad 0 $0.0009 15.4 s
+  right     scmt common-naga-2            steps 10 out   2249 bad 0 $0.0012 19.5 s
+  right     text common-matplotlib-2      steps  4 out    342 bad 0 $0.0002 4.9 s
+  right     scmt common-tokio-3           steps  5 out    978 bad 0 $0.0005 9.2 s
+  NO ANSWER text common-naga-2            steps 15 out   4267 bad 0 $0.0033 33.0 s
+  right     text common-tokio-3           steps  3 out   1017 bad 0 $0.0005 7.2 s
+  NO ANSWER scmt common-matplotlib-2      steps 15 out   2049 bad 0 $0.0016 33.5 s
+  right     scmt common-naga-3            steps  8 out   1393 bad 0 $0.0008 14.6 s
+  right     text common-matplotlib-3      steps  7 out   2416 bad 0 $0.0015 18.1 s
+  NO ANSWER scmt common-matplotlib-3      steps 15 out   3042 bad 0 $0.0029 35.3 s
+  right     text common-naga-3            steps 15 out   6467 bad 0 $0.0032 41.7 s
+  right     scmt common-sqlalchemy-3      steps  8 out   1242 bad 0 $0.0008 16.9 s
+  right     text common-sqlalchemy-3      steps  7 out   2419 bad 0 $0.0012 15.3 s
+  right     scmt common-matplotlib-4      steps  6 out    612 bad 0 $0.0004 11.4 s
+  right     text common-matplotlib-4      steps  4 out    491 bad 0 $0.0002 5.2 s
+  NO ANSWER scmt common-naga-4            steps 15 out   3121 bad 0 $0.0026 27.9 s
+  NO ANSWER text common-naga-4            steps 15 out   5499 bad 0 $0.0024 35.1 s
+  right     text common-sqlalchemy-4      steps  6 out   2194 bad 0 $0.0011 14.7 s
+  right     scmt common-sqlalchemy-4      steps 15 out   3453 bad 0 $0.0020 38.6 s
+  NO ANSWER scmt common-tokio-5           steps 15 out   4026 bad 0 $0.0023 35.0 s
+  right     scmt common-naga-5            steps  9 out   2311 bad 0 $0.0014 19.2 s
+  NO ANSWER text common-tokio-5           steps 15 out   8481 bad 0 $0.0052 49.8 s
+  right     scmt common-tokio-6           steps  9 out   2767 bad 0 $0.0015 20.9 s
+  right     text common-naga-5            steps 12 out   5530 bad 0 $0.0025 34.6 s
+  right     text common-naga-6            steps  6 out   1352 bad 0 $0.0008 10.7 s
+  right     scmt common-naga-6            steps  6 out   1286 bad 0 $0.0008 13.4 s
+  right     text common-tokio-6           steps 15 out   7039 bad 0 $0.0032 46.0 s
+  right     text common-sqlalchemy-6      steps 12 out   5143 bad 0 $0.0024 32.0 s
+  right     scmt common-sqlalchemy-6      steps 15 out   3728 bad 0 $0.0022 36.3 s
+  right     scmt common-naga-7            steps  5 out   1396 bad 0 $0.0007 11.2 s
+  right     scmt common-tokio-7           steps 15 out   4092 bad 0 $0.0030 33.4 s
+  right     text common-tokio-7           steps  7 out   3791 bad 0 $0.0016 24.3 s
+  right     text common-naga-7            steps  9 out   3306 bad 0 $0.0016 21.2 s
+  NO ANSWER text common-sqlalchemy-7      steps 15 out   4389 bad 0 $0.0051 33.1 s
+  NO ANSWER scmt common-sqlalchemy-7      steps 15 out   3765 bad 0 $0.0021 36.3 s
+  NO ANSWER scmt common-tokio-8           steps 15 out   3497 bad 0 $0.0021 34.0 s
+  right     text common-tokio-8           steps  5 out   1898 bad 0 $0.0008 12.5 s
+  right     text common-naga-8            steps  5 out   1162 bad 0 $0.0007 10.3 s
+  right     scmt common-naga-8            steps 15 out   3155 bad 0 $0.0066 30.1 s
+  right     scmt common-naga-9            steps  5 out    830 bad 0 $0.0005 7.5 s
+  NO ANSWER scmt common-tokio-9           steps 15 out   3031 bad 0 $0.0022 30.1 s
+  right     scmt common-tokio-10          steps  6 out    973 bad 0 $0.0006 10.9 s
+  wrong     text common-naga-9            steps  8 out   2287 bad 0 $0.0010 17.2 s
+  right     text common-tokio-10          steps  6 out   1867 bad 0 $0.0010 13.5 s
+  right     text common-tokio-9           steps 15 out   6241 bad 0 $0.0042 45.8 s
+  right     scmt many-matplotlib-2        steps  9 out   2372 bad 0 $0.0015 22.1 s
+  right     text many-matplotlib-2        steps 12 out   3317 bad 0 $0.0019 23.8 s
+  right     text many-sqlalchemy-2        steps  7 out   3246 bad 0 $0.0014 17.2 s
+  NO ANSWER scmt many-sqlalchemy-2        steps 15 out   3362 bad 0 $0.0019 35.8 s
+  right     text many-tokio-3             steps  6 out   4062 bad 0 $0.0017 18.6 s
+  NO ANSWER scmt many-tokio-3             steps 15 out   5274 bad 0 $0.0059 39.8 s
+  NO ANSWER scmt many-naga-3              steps 15 out   3766 bad 0 $0.0023 34.9 s
+  right     text many-matplotlib-3        steps  8 out   2535 bad 0 $0.0012 16.7 s
+  NO ANSWER text many-naga-3              steps 15 out   6587 bad 0 $0.0059 43.3 s
+  right     scmt many-matplotlib-3        steps 14 out   3701 bad 0 $0.0020 33.4 s
+  right     text many-sqlalchemy-3        steps  7 out   3048 bad 0 $0.0015 16.5 s
+  right     scmt many-tokio-4             steps  7 out   2691 bad 0 $0.0013 18.0 s
+  right     scmt many-sqlalchemy-3        steps 15 out   3983 bad 0 $0.0024 40.6 s
+  right     text many-tokio-4             steps 11 out   5970 bad 0 $0.0030 34.2 s
+  right     scmt many-naga-4              steps 14 out   5373 bad 0 $0.0026 35.5 s
+  right     scmt many-matplotlib-4        steps  8 out   1981 bad 0 $0.0015 18.0 s
+  right     text many-naga-4              steps 14 out   6478 bad 0 $0.0041 33.2 s
+  right     text many-matplotlib-4        steps  8 out   2291 bad 0 $0.0015 16.3 s
+  right     scmt many-sqlalchemy-4        steps 11 out   2425 bad 0 $0.0020 22.8 s
+  right     text many-sqlalchemy-4        steps 10 out   3905 bad 0 $0.0030 22.7 s
+  right     scmt many-naga-5              steps  8 out   3029 bad 0 $0.0024 18.7 s
+  right     text many-sqlalchemy-5        steps  3 out    629 bad 0 $0.0004 4.0 s
+  right     scmt many-sqlalchemy-5        steps  5 out   1181 bad 0 $0.0007 11.9 s
+  NO ANSWER scmt many-naga-6              steps 15 out   2963 bad 0 $0.0026 27.2 s
+  right     text many-naga-5              steps 12 out   8210 bad 0 $0.0044 39.9 s
+  NO ANSWER text many-naga-6              steps 15 out   3489 bad 0 $0.0028 25.9 s
+  right     scmt many-matplotlib-6        steps  6 out   1162 bad 0 $0.0014 13.0 s
+  right     text many-matplotlib-6        steps  6 out   1219 bad 0 $0.0009 9.9 s
+  NO ANSWER scmt many-sqlalchemy-6        steps 15 out   4335 bad 0 $0.0049 36.2 s
+  NO ANSWER scmt many-naga-7              steps 15 out   3474 bad 0 $0.0031 33.0 s
+  NO ANSWER text many-sqlalchemy-6        steps 15 out   7878 bad 0 $0.0090 42.5 s
+  right     scmt many-matplotlib-7        steps  6 out   1933 bad 0 $0.0011 16.3 s
+  right     text many-matplotlib-7        steps  8 out   2729 bad 0 $0.0013 17.9 s
+  NO ANSWER text many-naga-7              steps 15 out   5739 bad 0 $0.0057 38.3 s
+  NO ANSWER scmt many-sqlalchemy-7        steps 15 out   4319 bad 0 $0.0029 41.6 s
+  NO ANSWER text many-sqlalchemy-7        steps 15 out   8663 bad 0 $0.0111 46.0 s
+  right     scmt many-naga-8              steps 15 out   5957 bad 0 $0.0031 39.5 s
+  right     text many-matplotlib-8        steps  5 out   1240 bad 0 $0.0007 8.3 s
+  NO ANSWER text many-naga-8              steps 15 out   6713 bad 0 $0.0059 40.3 s
+  right     scmt many-matplotlib-8        steps 11 out   2973 bad 0 $0.0024 31.5 s
+  right     scmt many-sqlalchemy-8        steps 11 out   2508 bad 0 $0.0018 27.2 s
+  right     text many-sqlalchemy-8        steps  7 out   1758 bad 0 $0.0016 13.3 s
+  NO ANSWER scmt many-naga-9              steps 15 out   3902 bad 0 $0.0044 33.5 s
+  wrong     text many-naga-9              steps 11 out   5337 bad 0 $0.0026 30.6 s
+  NO ANSWER scmt many-matplotlib-9        steps 15 out   5082 bad 0 $0.0029 39.6 s
+  NO ANSWER text many-matplotlib-9        steps 15 out   7580 bad 0 $0.0088 41.3 s
+missing 0 | spent in all $0.2961 | wall 1041 s | bad calls 0 | error lines 0

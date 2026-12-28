@@ -1,0 +1,12 @@
+answers 174 (name not known 2) | found 181/183 = 98.91% | wrong 9/218 = 4.13% | virtual or pointer calls listed 27 | other #if branch 1 | silently incomplete 2/174 = 1.15% | with a warning 2
+  miss (False, 'WiFiClient::remoteIP', ['src/WiFiClient.cpp|607'])
+  miss (False, 'WiFiClient::remotePort', ['src/WiFiClient.cpp|607'])
+  wrong ('WiFiClient::fd', 'src/WiFiClient.cpp|469', 'WiFiClient::read', [('src/WiFiClient.cpp', 474)])
+  wrong ('WiFiClient::fd', 'src/WiFiClient.cpp|482', 'WiFiClient::peek', [('src/WiFiClient.cpp', 487)])
+  wrong ('WiFiClient::fd', 'src/WiFiClient.cpp|495', 'WiFiClient::available', [('src/WiFiClient.cpp', 502)])
+  wrong ('WiFiClient::write', 'src/WiFiClient.cpp|446', 'WiFiClient::write_P', [('src/WiFiClient.cpp', 447)])
+  wrong ('WiFiGenericClass::channel', 'src/WiFiMulti.cpp|89', 'WiFiMulti::run', [('src/WiFiMulti.cpp', 178)])
+  wrong ('WiFiGenericClass::disconnectReasonName', 'src/WiFiGeneric.cpp|1035', 'WiFiGenericClass::_eventCallback', [('src/WiFiGeneric.cpp', 1062)])
+  wrong ('WiFiGenericClass::eventName', 'src/WiFiGeneric.cpp|1035', 'WiFiGenericClass::_eventCallback', [('src/WiFiGeneric.cpp', 1040)])
+  wrong ('WiFiSTAClass::BSSIDstr', 'src/WiFiMulti.cpp|89', 'WiFiMulti::run', [('src/WiFiMulti.cpp', 177)])
+  wrong ('WiFiSTAClass::localIP', 'src/WiFiMulti.cpp|89', 'WiFiMulti::run', [('src/WiFiMulti.cpp', 176)])

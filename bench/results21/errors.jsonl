@@ -1,0 +1,1 @@
+{"run": "or35|common-naga-4|text|0", "code": "bad json", "text": "{\"glob\": \"*.rs\", \"pattern\": \"extend"}

@@ -1,0 +1,2 @@
+answers 450 | found 366/367 = 99.73% | wrong 0/366 = 0.00% | other #if branch 0 | silently incomplete 0/450 = 0.00% | with a warning 19
+  miss ('func028', [('file07.c', 'func029')], 'func030')

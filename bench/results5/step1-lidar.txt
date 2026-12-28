@@ -1,0 +1,4 @@
+== lidar old5
+answers 455 | found 445/445 = 100.00% | wrong 0/445 = 0.00% | other #if branch 0 | silently incomplete 0/455 = 0.00% | with a warning 14
+== lidar new5
+answers 455 | found 445/445 = 100.00% | wrong 0/445 = 0.00% | other #if branch 0 | silently incomplete 0/455 = 0.00% | with a warning 14

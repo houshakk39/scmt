@@ -1,0 +1,8 @@
+program03 old5 Debug: answers 1611 | found 2011/2011 = 100.00% | wrong 22/2045 = 1.08% | other #if branch 12 | silently incomplete 0/1611 = 0.00% | with a warning 16
+program03 new5 Debug: answers 1611 | found 2011/2011 = 100.00% | wrong 3/2014 = 0.15% | other #if branch 0 | silently incomplete 0/1611 = 0.00% | with a warning 16
+program03 new5 Release: answers 1611 | found 2011/2011 = 100.00% | wrong 3/2014 = 0.15% | other #if branch 0 | silently incomplete 0/1611 = 0.00% | with a warning 16
+program03 new5 none: answers 1611 | found 2011/2011 = 100.00% | wrong 22/2045 = 1.08% | other #if branch 12 | silently incomplete 0/1611 = 0.00% | with a warning 16
+program05 old5 Debug: answers 450 | found 366/367 = 99.73% | wrong 0/366 = 0.00% | other #if branch 0 | silently incomplete 0/450 = 0.00% | with a warning 19
+program05 new5 Debug: answers 450 | found 366/367 = 99.73% | wrong 0/366 = 0.00% | other #if branch 0 | silently incomplete 0/450 = 0.00% | with a warning 19
+program05 new5 Release: answers 450 | found 366/367 = 99.73% | wrong 0/366 = 0.00% | other #if branch 0 | silently incomplete 0/450 = 0.00% | with a warning 19
+program05 new5 none: answers 450 | found 366/367 = 99.73% | wrong 0/366 = 0.00% | other #if branch 0 | silently incomplete 0/450 = 0.00% | with a warning 19

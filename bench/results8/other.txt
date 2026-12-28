@@ -1,0 +1,16 @@
+work/dev/click: 300 names, 1317 answers, 0 different
+work/dev/csv: 300 names, 1313 answers, 0 different
+work/dev/program01: 300 names, 1448 answers, 0 different
+work/dev/tar: 208 names, 941 answers, 0 different
+work/r8/p/cjson: 300 names, 1412 answers, 0 different
+work/r8/p/fmt: 300 names, 1382 answers, 0 different
+work/r8/p/hound: 119 names, 587 answers, 0 different
+work/r8/p/httpx: 300 names, 1364 answers, 0 different
+work/r8/p/marshmallow: 300 names, 1332 answers, 0 different
+work/r8/p/plog: 25 names, 278 answers, 0 different
+work/r8/p/similar: 169 names, 806 answers, 0 different
+work/r8/p/sqlparse: 300 names, 1341 answers, 0 different
+work/r8/p/walkdir: 112 names, 558 answers, 0 different
+work/r8/p/zlib: 300 names, 1374 answers, 0 different
+work/r8/docs: 3 names, 117 answers, 0 different
+total: 15570 answers compared, 0 different

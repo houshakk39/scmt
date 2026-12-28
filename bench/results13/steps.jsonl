@@ -1,0 +1,259 @@
+{"run": "ollama|common-tokio-1|scmt|0", "ollama": "0.40.26", "tin": 472, "tout": 348, "as_text": 0, "sec": 17.4, "cut": false}
+{"run": "ollama|common-naga-1|scmt|0", "ollama": "0.40.26", "tin": 524, "tout": 724, "as_text": 0, "sec": 26.6, "cut": false}
+{"run": "ollama|common-matplotlib-1|scmt|0", "ollama": "0.40.26", "tin": 602, "tout": 515, "as_text": 0, "sec": 19.4, "cut": false}
+{"run": "ollama|common-sqlalchemy-1|scmt|0", "ollama": "0.40.26", "tin": 600, "tout": 588, "as_text": 0, "sec": 21.8, "cut": false}
+{"run": "ollama|common-tokio-2|scmt|0", "ollama": "0.40.26", "tin": 773, "tout": 653, "as_text": 0, "sec": 24.5, "cut": false}
+{"run": "ollama|common-naga-2|scmt|0", "ollama": "0.40.26", "tin": 684, "tout": 669, "as_text": 0, "sec": 24.4, "cut": false}
+{"run": "ollama|common-matplotlib-2|scmt|0", "ollama": "0.40.26", "tin": 488, "tout": 291, "as_text": 0, "sec": 11.2, "cut": false}
+{"run": "ollama|common-tokio-3|scmt|0", "ollama": "0.40.26", "tin": 504, "tout": 285, "as_text": 0, "sec": 10.9, "cut": false}
+{"run": "ollama|common-naga-3|scmt|0", "ollama": "0.40.26", "tin": 472, "tout": 264, "as_text": 0, "sec": 10.1, "cut": false}
+{"run": "ollama|common-matplotlib-3|scmt|0", "ollama": "0.40.26", "tin": 567, "tout": 288, "as_text": 0, "sec": 11.2, "cut": false}
+{"run": "ollama|common-sqlalchemy-3|scmt|0", "ollama": "0.40.26", "tin": 583, "tout": 587, "as_text": 0, "sec": 21.7, "cut": false}
+{"run": "ollama|common-naga-4|scmt|0", "ollama": "0.40.26", "tin": 850, "tout": 1455, "as_text": 0, "sec": 53.2, "cut": false}
+{"run": "ollama|common-matplotlib-4|scmt|0", "ollama": "0.40.26", "tin": 485, "tout": 239, "as_text": 0, "sec": 9.4, "cut": false}
+{"run": "ollama|common-sqlalchemy-4|scmt|0", "ollama": "0.40.26", "tin": 537, "tout": 623, "as_text": 0, "sec": 22.8, "cut": false}
+{"run": "ollama|common-tokio-5|scmt|0", "ollama": "0.40.26", "tin": 735, "tout": 1202, "as_text": 0, "sec": 49.7, "cut": false}
+{"run": "ollama|common-naga-5|scmt|0", "ollama": "0.40.26", "tin": 489, "tout": 494, "as_text": 0, "sec": 17.9, "cut": false}
+{"run": "ollama|common-sqlalchemy-5|scmt|0", "ollama": "0.40.26", "tin": 491, "tout": 300, "as_text": 0, "sec": 11.2, "cut": false}
+{"run": "ollama|common-tokio-6|scmt|0", "ollama": "0.40.26", "tin": 743, "tout": 515, "as_text": 0, "sec": 19.3, "cut": false}
+{"run": "ollama|common-naga-6|scmt|0", "ollama": "0.40.26", "tin": 492, "tout": 278, "as_text": 0, "sec": 10.4, "cut": false}
+{"run": "ollama|common-sqlalchemy-6|scmt|0", "ollama": "0.40.26", "tin": 594, "tout": 670, "as_text": 0, "sec": 25.0, "cut": false}
+{"run": "ollama|common-tokio-7|scmt|0", "ollama": "0.40.26", "tin": 631, "tout": 640, "as_text": 0, "sec": 25.3, "cut": false}
+{"run": "ollama|common-naga-7|scmt|0", "ollama": "0.40.26", "tin": 568, "tout": 698, "as_text": 0, "sec": 25.6, "cut": false}
+{"run": "ollama|common-sqlalchemy-7|scmt|0", "ollama": "0.40.26", "tin": 657, "tout": 618, "as_text": 0, "sec": 23.1, "cut": false}
+{"run": "ollama|common-tokio-8|scmt|0", "ollama": "0.40.26", "tin": 475, "tout": 186, "as_text": 0, "sec": 7.3, "cut": false}
+{"run": "ollama|common-naga-8|scmt|0", "ollama": "0.40.26", "tin": 476, "tout": 505, "as_text": 0, "sec": 18.5, "cut": false}
+{"run": "ollama|common-tokio-9|scmt|0", "ollama": "0.40.26", "tin": 468, "tout": 215, "as_text": 0, "sec": 8.3, "cut": false}
+{"run": "ollama|common-naga-9|scmt|0", "ollama": "0.40.26", "tin": 474, "tout": 332, "as_text": 0, "sec": 12.4, "cut": false}
+{"run": "ollama|common-tokio-10|scmt|0", "ollama": "0.40.26", "tin": 476, "tout": 242, "as_text": 0, "sec": 9.3, "cut": false}
+{"run": "ollama|many-tokio-1|scmt|0", "ollama": "0.40.26", "tin": 587, "tout": 738, "as_text": 0, "sec": 27.0, "cut": false}
+{"run": "ollama|many-naga-1|scmt|0", "ollama": "0.40.26", "tin": 710, "tout": 698, "as_text": 0, "sec": 26.3, "cut": false}
+{"run": "ollama|many-matplotlib-1|scmt|0", "ollama": "0.40.26", "tin": 726, "tout": 700, "as_text": 0, "sec": 26.1, "cut": false}
+{"run": "ollama|many-sqlalchemy-1|scmt|0", "ollama": "0.40.26", "tin": 592, "tout": 494, "as_text": 0, "sec": 18.5, "cut": false}
+{"run": "ollama|many-tokio-2|scmt|0", "ollama": "0.40.26", "tin": 904, "tout": 986, "as_text": 0, "sec": 36.7, "cut": false}
+{"run": "ollama|many-naga-2|scmt|0", "ollama": "0.40.26", "tin": 862, "tout": 2000, "as_text": 0, "sec": 73.6, "cut": true}
+{"run": "ollama|many-naga-2|scmt|0", "ollama": "0.40.26", "tin": 883, "tout": 1583, "as_text": 0, "sec": 56.8, "cut": false}
+{"run": "ollama|many-matplotlib-2|scmt|0", "ollama": "0.40.26", "tin": 747, "tout": 707, "as_text": 0, "sec": 26.6, "cut": false}
+{"run": "ollama|many-sqlalchemy-2|scmt|0", "ollama": "0.40.26", "tin": 636, "tout": 623, "as_text": 0, "sec": 23.0, "cut": false}
+{"run": "ollama|many-tokio-3|scmt|0", "ollama": "0.40.26", "tin": 1052, "tout": 1294, "as_text": 0, "sec": 48.2, "cut": false}
+{"run": "ollama|many-naga-3|scmt|0", "ollama": "0.40.26", "tin": 832, "tout": 1141, "as_text": 0, "sec": 42.0, "cut": false}
+{"run": "ollama|many-matplotlib-3|scmt|0", "ollama": "0.40.26", "tin": 634, "tout": 475, "as_text": 0, "sec": 18.1, "cut": false}
+{"run": "ollama|many-sqlalchemy-3|scmt|0", "ollama": "0.40.26", "tin": 754, "tout": 914, "as_text": 0, "sec": 33.9, "cut": false}
+{"run": "ollama|many-tokio-4|scmt|0", "ollama": "0.40.26", "tin": 670, "tout": 814, "as_text": 0, "sec": 29.7, "cut": false}
+{"run": "ollama|many-naga-4|scmt|0", "ollama": "0.40.26", "tin": 975, "tout": 1268, "as_text": 0, "sec": 46.9, "cut": false}
+{"run": "ollama|many-matplotlib-4|scmt|0", "ollama": "0.40.26", "tin": 647, "tout": 490, "as_text": 0, "sec": 18.6, "cut": false}
+{"run": "ollama|many-sqlalchemy-4|scmt|0", "ollama": "0.40.26", "tin": 697, "tout": 648, "as_text": 0, "sec": 24.3, "cut": false}
+{"run": "ollama|many-naga-5|scmt|0", "ollama": "0.40.26", "tin": 1093, "tout": 1659, "as_text": 0, "sec": 61.6, "cut": false}
+{"run": "ollama|many-matplotlib-5|scmt|0", "ollama": "0.40.26", "tin": 653, "tout": 770, "as_text": 0, "sec": 28.4, "cut": false}
+{"run": "ollama|many-sqlalchemy-5|scmt|0", "ollama": "0.40.26", "tin": 705, "tout": 996, "as_text": 0, "sec": 36.8, "cut": false}
+{"run": "ollama|many-naga-6|scmt|0", "ollama": "0.40.26", "tin": 891, "tout": 2000, "as_text": 0, "sec": 73.2, "cut": true}
+{"run": "ollama|many-naga-6|scmt|0", "ollama": "0.40.26", "tin": 912, "tout": 2000, "as_text": 0, "sec": 71.9, "cut": true}
+{"run": "ollama|many-naga-6|scmt|0", "ollama": "0.40.26", "tin": 912, "tout": 1125, "as_text": 0, "sec": 40.1, "cut": false}
+{"run": "ollama|many-matplotlib-6|scmt|0", "ollama": "0.40.26", "tin": 655, "tout": 783, "as_text": 0, "sec": 28.8, "cut": false}
+{"run": "ollama|many-sqlalchemy-6|scmt|0", "ollama": "0.40.26", "tin": 973, "tout": 2000, "as_text": 0, "sec": 73.6, "cut": true}
+{"run": "ollama|many-sqlalchemy-6|scmt|0", "ollama": "0.40.26", "tin": 994, "tout": 1313, "as_text": 0, "sec": 47.1, "cut": false}
+{"run": "ollama|many-naga-7|scmt|0", "ollama": "0.40.26", "tin": 734, "tout": 777, "as_text": 0, "sec": 28.8, "cut": false}
+{"run": "ollama|many-matplotlib-7|scmt|0", "ollama": "0.40.26", "tin": 664, "tout": 561, "as_text": 0, "sec": 20.8, "cut": false}
+{"run": "ollama|many-sqlalchemy-7|scmt|0", "ollama": "0.40.26", "tin": 881, "tout": 863, "as_text": 0, "sec": 32.2, "cut": false}
+{"run": "ollama|many-naga-8|scmt|0", "ollama": "0.40.26", "tin": 1275, "tout": 2000, "as_text": 0, "sec": 74.5, "cut": true}
+{"run": "ollama|many-naga-8|scmt|0", "ollama": "0.40.26", "tin": 1296, "tout": 2000, "as_text": 0, "sec": 72.5, "cut": true}
+{"run": "ollama|many-naga-8|scmt|0", "ollama": "0.40.26", "tin": 1296, "tout": 2000, "as_text": 0, "sec": 72.3, "cut": true}
+{"run": "ollama|many-matplotlib-8|scmt|0", "ollama": "0.40.26", "tin": 608, "tout": 462, "as_text": 0, "sec": 17.5, "cut": false}
+{"run": "ollama|many-sqlalchemy-8|scmt|0", "ollama": "0.40.26", "tin": 640, "tout": 641, "as_text": 0, "sec": 23.9, "cut": false}
+{"run": "ollama|many-naga-9|scmt|0", "ollama": "0.40.26", "tin": 688, "tout": 691, "as_text": 0, "sec": 25.7, "cut": false}
+{"run": "ollama|many-matplotlib-9|scmt|0", "ollama": "0.40.26", "tin": 923, "tout": 1142, "as_text": 0, "sec": 42.4, "cut": false}
+{"run": "plain|common-tokio-1|scmt|0", "ctx": 32768, "tin": 473, "tout": 253, "as_text": 0, "sec": 4.8, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-1|scmt|0", "ctx": 32768, "tin": 525, "tout": 574, "as_text": 0, "sec": 8.9, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-matplotlib-1|scmt|0", "ctx": 32768, "tin": 603, "tout": 563, "as_text": 0, "sec": 9.0, "write": 68.6, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-sqlalchemy-1|scmt|0", "ctx": 32768, "tin": 601, "tout": 632, "as_text": 0, "sec": 10.0, "write": 68.6, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-2|scmt|0", "ctx": 32768, "tin": 774, "tout": 1066, "as_text": 0, "sec": 16.8, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-2|scmt|0", "ctx": 32768, "tin": 685, "tout": 585, "as_text": 0, "sec": 9.4, "write": 68.5, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-matplotlib-2|scmt|0", "ctx": 32768, "tin": 489, "tout": 251, "as_text": 0, "sec": 4.2, "write": 69.1, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-3|scmt|0", "ctx": 32768, "tin": 505, "tout": 378, "as_text": 0, "sec": 6.0, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-3|scmt|0", "ctx": 32768, "tin": 473, "tout": 294, "as_text": 0, "sec": 4.7, "write": 69.0, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-matplotlib-3|scmt|0", "ctx": 32768, "tin": 568, "tout": 259, "as_text": 0, "sec": 4.4, "write": 69.0, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-sqlalchemy-3|scmt|0", "ctx": 32768, "tin": 584, "tout": 278, "as_text": 0, "sec": 4.7, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-4|scmt|0", "ctx": 32768, "tin": 851, "tout": 2000, "as_text": 0, "sec": 30.8, "write": 67.7, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|common-naga-4|scmt|0", "ctx": 32768, "tin": 872, "tout": 902, "as_text": 0, "sec": 13.4, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-matplotlib-4|scmt|0", "ctx": 32768, "tin": 486, "tout": 288, "as_text": 0, "sec": 4.7, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-sqlalchemy-4|scmt|0", "ctx": 32768, "tin": 538, "tout": 349, "as_text": 0, "sec": 5.6, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-5|scmt|0", "ctx": 32768, "tin": 736, "tout": 978, "as_text": 0, "sec": 15.3, "write": 68.3, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-5|scmt|0", "ctx": 32768, "tin": 490, "tout": 208, "as_text": 0, "sec": 3.5, "write": 69.0, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-sqlalchemy-5|scmt|0", "ctx": 32768, "tin": 492, "tout": 270, "as_text": 0, "sec": 4.5, "write": 69.0, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-6|scmt|0", "ctx": 32768, "tin": 744, "tout": 2000, "as_text": 0, "sec": 30.5, "write": 67.8, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|common-tokio-6|scmt|0", "ctx": 32768, "tin": 765, "tout": 269, "as_text": 0, "sec": 4.1, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-6|scmt|0", "ctx": 32768, "tin": 493, "tout": 566, "as_text": 0, "sec": 8.7, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-sqlalchemy-6|scmt|0", "ctx": 32768, "tin": 595, "tout": 456, "as_text": 0, "sec": 7.4, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-7|scmt|0", "ctx": 32768, "tin": 632, "tout": 261, "as_text": 0, "sec": 4.5, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-7|scmt|0", "ctx": 32768, "tin": 569, "tout": 368, "as_text": 0, "sec": 5.9, "write": 69.1, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-sqlalchemy-7|scmt|0", "ctx": 32768, "tin": 658, "tout": 752, "as_text": 0, "sec": 11.8, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-8|scmt|0", "ctx": 32768, "tin": 476, "tout": 248, "as_text": 0, "sec": 4.0, "write": 69.4, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-8|scmt|0", "ctx": 32768, "tin": 477, "tout": 167, "as_text": 0, "sec": 2.9, "write": 69.4, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-9|scmt|0", "ctx": 32768, "tin": 469, "tout": 171, "as_text": 0, "sec": 2.9, "write": 69.5, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-naga-9|scmt|0", "ctx": 32768, "tin": 475, "tout": 324, "as_text": 0, "sec": 5.1, "write": 69.3, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|common-tokio-10|scmt|0", "ctx": 32768, "tin": 477, "tout": 239, "as_text": 0, "sec": 3.9, "write": 69.3, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-tokio-1|scmt|0", "ctx": 32768, "tin": 588, "tout": 511, "as_text": 0, "sec": 8.1, "write": 69.0, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-1|scmt|0", "ctx": 32768, "tin": 711, "tout": 931, "as_text": 0, "sec": 14.6, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-1|scmt|0", "ctx": 32768, "tin": 727, "tout": 726, "as_text": 0, "sec": 11.6, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-1|scmt|0", "ctx": 32768, "tin": 593, "tout": 449, "as_text": 0, "sec": 7.2, "write": 69.1, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-tokio-2|scmt|0", "ctx": 32768, "tin": 905, "tout": 1242, "as_text": 0, "sec": 19.5, "write": 68.3, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-2|scmt|0", "ctx": 32768, "tin": 863, "tout": 896, "as_text": 0, "sec": 14.3, "write": 68.5, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-2|scmt|0", "ctx": 32768, "tin": 748, "tout": 677, "as_text": 0, "sec": 10.9, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-2|scmt|0", "ctx": 32768, "tin": 637, "tout": 658, "as_text": 0, "sec": 10.4, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-tokio-3|scmt|0", "ctx": 32768, "tin": 1053, "tout": 1862, "as_text": 0, "sec": 29.1, "write": 67.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-3|scmt|0", "ctx": 32768, "tin": 833, "tout": 1349, "as_text": 0, "sec": 21.1, "write": 67.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-3|scmt|0", "ctx": 32768, "tin": 635, "tout": 742, "as_text": 0, "sec": 11.7, "write": 68.3, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-3|scmt|0", "ctx": 32768, "tin": 755, "tout": 1164, "as_text": 0, "sec": 18.1, "write": 68.3, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-tokio-4|scmt|0", "ctx": 32768, "tin": 671, "tout": 909, "as_text": 0, "sec": 14.2, "write": 68.4, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-4|scmt|0", "ctx": 32768, "tin": 976, "tout": 2000, "as_text": 0, "sec": 31.0, "write": 67.9, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|many-naga-4|scmt|0", "ctx": 32768, "tin": 997, "tout": 1372, "as_text": 0, "sec": 20.3, "write": 68.1, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-4|scmt|0", "ctx": 32768, "tin": 648, "tout": 488, "as_text": 0, "sec": 7.9, "write": 69.0, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-4|scmt|0", "ctx": 32768, "tin": 698, "tout": 615, "as_text": 0, "sec": 9.8, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-5|scmt|0", "ctx": 32768, "tin": 1094, "tout": 1444, "as_text": 0, "sec": 23.0, "write": 68.1, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-5|scmt|0", "ctx": 32768, "tin": 654, "tout": 779, "as_text": 0, "sec": 12.3, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-5|scmt|0", "ctx": 32768, "tin": 706, "tout": 610, "as_text": 0, "sec": 9.9, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-6|scmt|0", "ctx": 32768, "tin": 892, "tout": 974, "as_text": 0, "sec": 15.5, "write": 68.4, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-6|scmt|0", "ctx": 32768, "tin": 656, "tout": 785, "as_text": 0, "sec": 12.4, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-6|scmt|0", "ctx": 32768, "tin": 974, "tout": 1458, "as_text": 0, "sec": 23.0, "write": 67.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-7|scmt|0", "ctx": 32768, "tin": 735, "tout": 644, "as_text": 0, "sec": 10.4, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-7|scmt|0", "ctx": 32768, "tin": 665, "tout": 650, "as_text": 0, "sec": 10.4, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-7|scmt|0", "ctx": 32768, "tin": 882, "tout": 960, "as_text": 0, "sec": 15.4, "write": 68.5, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-8|scmt|0", "ctx": 32768, "tin": 1276, "tout": 2000, "as_text": 0, "sec": 31.7, "write": 67.6, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|many-naga-8|scmt|0", "ctx": 32768, "tin": 1297, "tout": 2000, "as_text": 0, "sec": 29.8, "write": 67.6, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|many-naga-8|scmt|0", "ctx": 32768, "tin": 1297, "tout": 2000, "as_text": 0, "sec": 29.7, "write": 67.6, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|many-matplotlib-8|scmt|0", "ctx": 32768, "tin": 609, "tout": 455, "as_text": 0, "sec": 7.4, "write": 69.1, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-sqlalchemy-8|scmt|0", "ctx": 32768, "tin": 641, "tout": 613, "as_text": 0, "sec": 9.7, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-naga-9|scmt|0", "ctx": 32768, "tin": 689, "tout": 811, "as_text": 0, "sec": 12.7, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "plain|many-matplotlib-9|scmt|0", "ctx": 32768, "tin": 924, "tout": 2000, "as_text": 0, "sec": 30.8, "write": 67.9, "drafted": null, "kept": null, "cut": true}
+{"run": "plain|many-matplotlib-9|scmt|0", "ctx": 32768, "tin": 945, "tout": 1054, "as_text": 0, "sec": 15.6, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-1|scmt|0", "ctx": 32768, "tin": 473, "tout": 263, "as_text": 0, "sec": 4.9, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-1|scmt|0", "ctx": 32768, "tin": 525, "tout": 517, "as_text": 0, "sec": 8.1, "write": 68.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-matplotlib-1|scmt|0", "ctx": 32768, "tin": 603, "tout": 627, "as_text": 0, "sec": 9.9, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-sqlalchemy-1|scmt|0", "ctx": 32768, "tin": 601, "tout": 545, "as_text": 0, "sec": 8.7, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-2|scmt|0", "ctx": 32768, "tin": 774, "tout": 328, "as_text": 0, "sec": 5.9, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-2|scmt|0", "ctx": 32768, "tin": 685, "tout": 168, "as_text": 0, "sec": 3.3, "write": 68.5, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-matplotlib-2|scmt|0", "ctx": 32768, "tin": 489, "tout": 231, "as_text": 0, "sec": 3.9, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-3|scmt|0", "ctx": 32768, "tin": 505, "tout": 341, "as_text": 0, "sec": 5.5, "write": 68.6, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-3|scmt|0", "ctx": 32768, "tin": 473, "tout": 1060, "as_text": 0, "sec": 16.0, "write": 68.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-3|scmt|0", "ctx": 32768, "tin": 494, "tout": 220, "as_text": 0, "sec": 3.3, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-matplotlib-3|scmt|0", "ctx": 32768, "tin": 568, "tout": 2000, "as_text": 0, "sec": 30.5, "write": 67.1, "drafted": null, "kept": null, "cut": true}
+{"run": "solo|common-matplotlib-3|scmt|0", "ctx": 32768, "tin": 589, "tout": 339, "as_text": 0, "sec": 5.1, "write": 68.5, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-sqlalchemy-3|scmt|0", "ctx": 32768, "tin": 584, "tout": 763, "as_text": 0, "sec": 12.0, "write": 68.1, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-4|scmt|0", "ctx": 32768, "tin": 851, "tout": 1224, "as_text": 0, "sec": 19.4, "write": 67.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-matplotlib-4|scmt|0", "ctx": 32768, "tin": 486, "tout": 218, "as_text": 0, "sec": 3.7, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-sqlalchemy-4|scmt|0", "ctx": 32768, "tin": 538, "tout": 428, "as_text": 0, "sec": 6.8, "write": 68.5, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-5|scmt|0", "ctx": 32768, "tin": 736, "tout": 909, "as_text": 0, "sec": 14.4, "write": 67.7, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-5|scmt|0", "ctx": 32768, "tin": 490, "tout": 218, "as_text": 0, "sec": 3.7, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-sqlalchemy-5|scmt|0", "ctx": 32768, "tin": 492, "tout": 301, "as_text": 0, "sec": 4.9, "write": 68.6, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-6|scmt|0", "ctx": 32768, "tin": 744, "tout": 774, "as_text": 0, "sec": 12.4, "write": 67.8, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-6|scmt|0", "ctx": 32768, "tin": 493, "tout": 318, "as_text": 0, "sec": 5.1, "write": 68.7, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-sqlalchemy-6|scmt|0", "ctx": 32768, "tin": 595, "tout": 610, "as_text": 0, "sec": 9.7, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-7|scmt|0", "ctx": 32768, "tin": 632, "tout": 355, "as_text": 0, "sec": 5.9, "write": 68.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-7|scmt|0", "ctx": 32768, "tin": 569, "tout": 432, "as_text": 0, "sec": 6.9, "write": 68.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-sqlalchemy-7|scmt|0", "ctx": 32768, "tin": 658, "tout": 520, "as_text": 0, "sec": 8.5, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-8|scmt|0", "ctx": 32768, "tin": 476, "tout": 189, "as_text": 0, "sec": 3.2, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-8|scmt|0", "ctx": 32768, "tin": 477, "tout": 188, "as_text": 0, "sec": 3.2, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-9|scmt|0", "ctx": 32768, "tin": 469, "tout": 263, "as_text": 0, "sec": 4.2, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-naga-9|scmt|0", "ctx": 32768, "tin": 475, "tout": 242, "as_text": 0, "sec": 3.9, "write": 68.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|common-tokio-10|scmt|0", "ctx": 32768, "tin": 477, "tout": 257, "as_text": 0, "sec": 4.2, "write": 68.8, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-tokio-1|scmt|0", "ctx": 32768, "tin": 588, "tout": 578, "as_text": 0, "sec": 9.2, "write": 68.3, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-1|scmt|0", "ctx": 32768, "tin": 711, "tout": 1658, "as_text": 0, "sec": 25.7, "write": 67.1, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-1|scmt|0", "ctx": 32768, "tin": 727, "tout": 719, "as_text": 0, "sec": 11.7, "write": 67.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-1|scmt|0", "ctx": 32768, "tin": 593, "tout": 469, "as_text": 0, "sec": 7.6, "write": 68.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-tokio-2|scmt|0", "ctx": 32768, "tin": 905, "tout": 1101, "as_text": 0, "sec": 17.7, "write": 67.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-2|scmt|0", "ctx": 32768, "tin": 863, "tout": 1107, "as_text": 0, "sec": 17.7, "write": 67.3, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-2|scmt|0", "ctx": 32768, "tin": 748, "tout": 584, "as_text": 0, "sec": 9.7, "write": 67.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-2|scmt|0", "ctx": 32768, "tin": 637, "tout": 504, "as_text": 0, "sec": 8.2, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-tokio-3|scmt|0", "ctx": 32768, "tin": 1053, "tout": 1979, "as_text": 0, "sec": 31.6, "write": 66.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-tokio-3|scmt|0", "ctx": 32768, "tin": 1074, "tout": 1276, "as_text": 0, "sec": 19.3, "write": 66.7, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-3|scmt|0", "ctx": 32768, "tin": 833, "tout": 2000, "as_text": 0, "sec": 31.2, "write": 66.6, "drafted": null, "kept": null, "cut": true}
+{"run": "solo|many-naga-3|scmt|0", "ctx": 32768, "tin": 854, "tout": 906, "as_text": 0, "sec": 13.6, "write": 67.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-3|scmt|0", "ctx": 32768, "tin": 635, "tout": 745, "as_text": 0, "sec": 11.8, "write": 67.7, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-3|scmt|0", "ctx": 32768, "tin": 755, "tout": 717, "as_text": 0, "sec": 11.6, "write": 67.7, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-tokio-4|scmt|0", "ctx": 32768, "tin": 671, "tout": 1652, "as_text": 0, "sec": 25.5, "write": 67.1, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-4|scmt|0", "ctx": 32768, "tin": 976, "tout": 1143, "as_text": 0, "sec": 18.6, "write": 67.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-4|scmt|0", "ctx": 32768, "tin": 648, "tout": 626, "as_text": 0, "sec": 10.0, "write": 68.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-4|scmt|0", "ctx": 32768, "tin": 698, "tout": 633, "as_text": 0, "sec": 10.3, "write": 67.4, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-5|scmt|0", "ctx": 32768, "tin": 1094, "tout": 1563, "as_text": 0, "sec": 25.3, "write": 66.5, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-5|scmt|0", "ctx": 32768, "tin": 654, "tout": 791, "as_text": 0, "sec": 12.6, "write": 67.9, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-5|scmt|0", "ctx": 32768, "tin": 706, "tout": 626, "as_text": 0, "sec": 10.3, "write": 68.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-6|scmt|0", "ctx": 32768, "tin": 892, "tout": 1042, "as_text": 0, "sec": 16.8, "write": 67.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-6|scmt|0", "ctx": 32768, "tin": 656, "tout": 1258, "as_text": 0, "sec": 19.6, "write": 67.5, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-6|scmt|0", "ctx": 32768, "tin": 974, "tout": 1137, "as_text": 0, "sec": 18.5, "write": 67.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-7|scmt|0", "ctx": 32768, "tin": 735, "tout": 617, "as_text": 0, "sec": 10.1, "write": 67.8, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-7|scmt|0", "ctx": 32768, "tin": 665, "tout": 2000, "as_text": 0, "sec": 30.8, "write": 66.9, "drafted": null, "kept": null, "cut": true}
+{"run": "solo|many-matplotlib-7|scmt|0", "ctx": 32768, "tin": 686, "tout": 546, "as_text": 0, "sec": 8.2, "write": 68.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-7|scmt|0", "ctx": 32768, "tin": 882, "tout": 1112, "as_text": 0, "sec": 17.9, "write": 67.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-8|scmt|0", "ctx": 32768, "tin": 1276, "tout": 2000, "as_text": 0, "sec": 32.4, "write": 65.9, "drafted": null, "kept": null, "cut": true}
+{"run": "solo|many-naga-8|scmt|0", "ctx": 32768, "tin": 1297, "tout": 2000, "as_text": 0, "sec": 30.5, "write": 65.8, "drafted": null, "kept": null, "cut": true}
+{"run": "solo|many-naga-8|scmt|0", "ctx": 32768, "tin": 1297, "tout": 1463, "as_text": 0, "sec": 22.2, "write": 66.3, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-8|scmt|0", "ctx": 32768, "tin": 609, "tout": 490, "as_text": 0, "sec": 8.0, "write": 68.3, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-sqlalchemy-8|scmt|0", "ctx": 32768, "tin": 641, "tout": 511, "as_text": 0, "sec": 8.3, "write": 68.2, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-naga-9|scmt|0", "ctx": 32768, "tin": 689, "tout": 550, "as_text": 0, "sec": 9.0, "write": 68.0, "drafted": null, "kept": null, "cut": false}
+{"run": "solo|many-matplotlib-9|scmt|0", "ctx": 32768, "tin": 924, "tout": 1758, "as_text": 0, "sec": 27.8, "write": 66.6, "drafted": null, "kept": null, "cut": false}
+{"run": "spec|common-tokio-1|scmt|0", "ctx": 32768, "tin": 473, "tout": 261, "as_text": 0, "sec": 7.1, "write": 46.8, "drafted": 213, "kept": 170, "cut": false}
+{"run": "spec|common-naga-1|scmt|0", "ctx": 32768, "tin": 525, "tout": 328, "as_text": 0, "sec": 7.9, "write": 46.4, "drafted": 270, "kept": 213, "cut": false}
+{"run": "spec|common-matplotlib-1|scmt|0", "ctx": 32768, "tin": 603, "tout": 454, "as_text": 0, "sec": 9.9, "write": 51.4, "drafted": 357, "kept": 319, "cut": false}
+{"run": "spec|common-sqlalchemy-1|scmt|0", "ctx": 32768, "tin": 601, "tout": 560, "as_text": 0, "sec": 11.6, "write": 53.0, "drafted": 432, "kept": 399, "cut": false}
+{"run": "spec|common-tokio-2|scmt|0", "ctx": 32768, "tin": 774, "tout": 274, "as_text": 0, "sec": 7.8, "write": 44.5, "drafted": 228, "kept": 176, "cut": false}
+{"run": "spec|common-naga-2|scmt|0", "ctx": 32768, "tin": 685, "tout": 360, "as_text": 0, "sec": 8.7, "write": 48.7, "drafted": 288, "kept": 246, "cut": false}
+{"run": "spec|common-matplotlib-2|scmt|0", "ctx": 32768, "tin": 489, "tout": 310, "as_text": 0, "sec": 7.1, "write": 49.1, "drafted": 246, "kept": 213, "cut": false}
+{"run": "spec|common-tokio-3|scmt|0", "ctx": 32768, "tin": 505, "tout": 256, "as_text": 0, "sec": 6.3, "write": 46.2, "drafted": 210, "kept": 169, "cut": false}
+{"run": "spec|common-naga-3|scmt|0", "ctx": 32768, "tin": 473, "tout": 222, "as_text": 0, "sec": 5.5, "write": 45.6, "drafted": 183, "kept": 143, "cut": false}
+{"run": "spec|common-matplotlib-3|scmt|0", "ctx": 32768, "tin": 568, "tout": 267, "as_text": 0, "sec": 6.6, "write": 47.0, "drafted": 219, "kept": 174, "cut": false}
+{"run": "spec|common-sqlalchemy-3|scmt|0", "ctx": 32768, "tin": 584, "tout": 573, "as_text": 0, "sec": 13.1, "write": 47.4, "drafted": 465, "kept": 379, "cut": false}
+{"run": "spec|common-naga-4|scmt|0", "ctx": 32768, "tin": 851, "tout": 907, "as_text": 0, "sec": 19.5, "write": 51.2, "drafted": 711, "kept": 633, "cut": false}
+{"run": "spec|common-matplotlib-4|scmt|0", "ctx": 32768, "tin": 486, "tout": 180, "as_text": 0, "sec": 4.7, "write": 46.4, "drafted": 147, "kept": 118, "cut": false}
+{"run": "spec|common-sqlalchemy-4|scmt|0", "ctx": 32768, "tin": 538, "tout": 509, "as_text": 0, "sec": 11.4, "write": 48.2, "drafted": 411, "kept": 339, "cut": false}
+{"run": "spec|common-tokio-5|scmt|0", "ctx": 32768, "tin": 736, "tout": 2000, "as_text": 0, "sec": 38.6, "write": 53.9, "drafted": 1533, "kept": 1449, "cut": true}
+{"run": "spec|common-tokio-5|scmt|0", "ctx": 32768, "tin": 757, "tout": 862, "as_text": 0, "sec": 17.5, "write": 50.1, "drafted": 684, "kept": 596, "cut": false}
+{"run": "spec|common-naga-5|scmt|0", "ctx": 32768, "tin": 490, "tout": 251, "as_text": 0, "sec": 6.6, "write": 42.9, "drafted": 213, "kept": 152, "cut": false}
+{"run": "spec|common-sqlalchemy-5|scmt|0", "ctx": 32768, "tin": 492, "tout": 256, "as_text": 0, "sec": 6.2, "write": 46.8, "drafted": 207, "kept": 169, "cut": false}
+{"run": "spec|common-tokio-6|scmt|0", "ctx": 32768, "tin": 744, "tout": 2000, "as_text": 0, "sec": 43.2, "write": 47.9, "drafted": 1603, "kept": 1344, "cut": true}
+{"run": "spec|common-tokio-6|scmt|0", "ctx": 32768, "tin": 765, "tout": 2000, "as_text": 0, "sec": 42.1, "write": 47.8, "drafted": 1613, "kept": 1342, "cut": true}
+{"run": "spec|common-tokio-6|scmt|0", "ctx": 32768, "tin": 765, "tout": 788, "as_text": 0, "sec": 17.0, "write": 46.9, "drafted": 636, "kept": 519, "cut": false}
+{"run": "spec|common-naga-6|scmt|0", "ctx": 32768, "tin": 493, "tout": 331, "as_text": 0, "sec": 7.7, "write": 47.5, "drafted": 267, "kept": 219, "cut": false}
+{"run": "spec|common-sqlalchemy-6|scmt|0", "ctx": 32768, "tin": 595, "tout": 519, "as_text": 0, "sec": 11.4, "write": 50.2, "drafted": 411, "kept": 357, "cut": false}
+{"run": "spec|common-tokio-7|scmt|0", "ctx": 32768, "tin": 632, "tout": 838, "as_text": 0, "sec": 17.7, "write": 50.6, "drafted": 663, "kept": 581, "cut": false}
+{"run": "spec|common-naga-7|scmt|0", "ctx": 32768, "tin": 569, "tout": 425, "as_text": 0, "sec": 9.8, "write": 48.0, "drafted": 348, "kept": 284, "cut": false}
+{"run": "spec|common-sqlalchemy-7|scmt|0", "ctx": 32768, "tin": 658, "tout": 640, "as_text": 0, "sec": 14.6, "write": 48.2, "drafted": 516, "kept": 431, "cut": false}
+{"run": "spec|common-tokio-8|scmt|0", "ctx": 32768, "tin": 476, "tout": 280, "as_text": 0, "sec": 6.5, "write": 47.9, "drafted": 225, "kept": 188, "cut": false}
+{"run": "spec|common-naga-8|scmt|0", "ctx": 32768, "tin": 477, "tout": 262, "as_text": 0, "sec": 6.8, "write": 43.2, "drafted": 228, "kept": 162, "cut": false}
+{"run": "spec|common-tokio-9|scmt|0", "ctx": 32768, "tin": 469, "tout": 254, "as_text": 0, "sec": 6.6, "write": 42.6, "drafted": 216, "kept": 157, "cut": false}
+{"run": "spec|common-naga-9|scmt|0", "ctx": 32768, "tin": 475, "tout": 177, "as_text": 0, "sec": 4.5, "write": 45.7, "drafted": 147, "kept": 113, "cut": false}
+{"run": "spec|common-tokio-10|scmt|0", "ctx": 32768, "tin": 477, "tout": 247, "as_text": 0, "sec": 6.0, "write": 46.9, "drafted": 201, "kept": 161, "cut": false}
+{"run": "spec|many-tokio-1|scmt|0", "ctx": 32768, "tin": 588, "tout": 527, "as_text": 0, "sec": 13.7, "write": 41.6, "drafted": 453, "kept": 311, "cut": false}
+{"run": "spec|many-naga-1|scmt|0", "ctx": 32768, "tin": 711, "tout": 2000, "as_text": 0, "sec": 42.7, "write": 48.6, "drafted": 1596, "kept": 1361, "cut": true}
+{"run": "spec|many-naga-1|scmt|0", "ctx": 32768, "tin": 732, "tout": 1062, "as_text": 0, "sec": 20.8, "write": 51.7, "drafted": 828, "kept": 747, "cut": false}
+{"run": "spec|many-matplotlib-1|scmt|0", "ctx": 32768, "tin": 727, "tout": 680, "as_text": 0, "sec": 14.5, "write": 52.3, "drafted": 528, "kept": 485, "cut": false}
+{"run": "spec|many-sqlalchemy-1|scmt|0", "ctx": 32768, "tin": 593, "tout": 431, "as_text": 0, "sec": 9.6, "write": 50.3, "drafted": 342, "kept": 297, "cut": false}
+{"run": "spec|many-tokio-2|scmt|0", "ctx": 32768, "tin": 905, "tout": 2000, "as_text": 0, "sec": 42.4, "write": 49.5, "drafted": 1585, "kept": 1379, "cut": true}
+{"run": "spec|many-tokio-2|scmt|0", "ctx": 32768, "tin": 926, "tout": 1000, "as_text": 0, "sec": 19.4, "write": 52.3, "drafted": 777, "kept": 712, "cut": false}
+{"run": "spec|many-naga-2|scmt|0", "ctx": 32768, "tin": 863, "tout": 2000, "as_text": 0, "sec": 39.4, "write": 53.3, "drafted": 1535, "kept": 1443, "cut": true}
+{"run": "spec|many-naga-2|scmt|0", "ctx": 32768, "tin": 884, "tout": 1394, "as_text": 0, "sec": 28.6, "write": 49.2, "drafted": 1113, "kept": 956, "cut": false}
+{"run": "spec|many-matplotlib-2|scmt|0", "ctx": 32768, "tin": 748, "tout": 667, "as_text": 0, "sec": 14.2, "write": 52.8, "drafted": 516, "kept": 475, "cut": false}
+{"run": "spec|many-sqlalchemy-2|scmt|0", "ctx": 32768, "tin": 637, "tout": 713, "as_text": 0, "sec": 16.3, "write": 47.1, "drafted": 579, "kept": 473, "cut": false}
+{"run": "spec|many-tokio-3|scmt|0", "ctx": 32768, "tin": 1053, "tout": 905, "as_text": 0, "sec": 20.1, "write": 51.5, "drafted": 711, "kept": 638, "cut": false}
+{"run": "spec|many-naga-3|scmt|0", "ctx": 32768, "tin": 833, "tout": 824, "as_text": 0, "sec": 17.4, "write": 52.6, "drafted": 639, "kept": 588, "cut": false}
+{"run": "spec|many-matplotlib-3|scmt|0", "ctx": 32768, "tin": 635, "tout": 502, "as_text": 0, "sec": 10.9, "write": 51.8, "drafted": 393, "kept": 354, "cut": false}
+{"run": "spec|many-sqlalchemy-3|scmt|0", "ctx": 32768, "tin": 755, "tout": 745, "as_text": 0, "sec": 15.7, "write": 52.5, "drafted": 576, "kept": 529, "cut": false}
+{"run": "spec|many-tokio-4|scmt|0", "ctx": 32768, "tin": 671, "tout": 930, "as_text": 0, "sec": 19.1, "write": 52.1, "drafted": 723, "kept": 661, "cut": false}
+{"run": "spec|many-naga-4|scmt|0", "ctx": 32768, "tin": 976, "tout": 905, "as_text": 0, "sec": 20.0, "write": 50.9, "drafted": 708, "kept": 633, "cut": false}
+{"run": "spec|many-matplotlib-4|scmt|0", "ctx": 32768, "tin": 648, "tout": 519, "as_text": 0, "sec": 11.1, "write": 52.3, "drafted": 402, "kept": 368, "cut": false}
+{"run": "spec|many-sqlalchemy-4|scmt|0", "ctx": 32768, "tin": 698, "tout": 599, "as_text": 0, "sec": 12.9, "write": 51.8, "drafted": 468, "kept": 420, "cut": false}
+{"run": "spec|many-naga-5|scmt|0", "ctx": 32768, "tin": 1094, "tout": 1347, "as_text": 0, "sec": 27.4, "write": 54.3, "drafted": 1026, "kept": 982, "cut": false}
+{"run": "spec|many-matplotlib-5|scmt|0", "ctx": 32768, "tin": 654, "tout": 678, "as_text": 0, "sec": 14.9, "write": 50.2, "drafted": 537, "kept": 470, "cut": false}
+{"run": "spec|many-sqlalchemy-5|scmt|0", "ctx": 32768, "tin": 706, "tout": 464, "as_text": 0, "sec": 11.6, "write": 46.2, "drafted": 381, "kept": 302, "cut": false}
+{"run": "spec|many-naga-6|scmt|0", "ctx": 32768, "tin": 892, "tout": 1187, "as_text": 0, "sec": 24.6, "write": 52.3, "drafted": 918, "kept": 842, "cut": false}
+{"run": "spec|many-matplotlib-6|scmt|0", "ctx": 32768, "tin": 656, "tout": 554, "as_text": 0, "sec": 11.9, "write": 52.4, "drafted": 429, "kept": 391, "cut": false}
+{"run": "spec|many-sqlalchemy-6|scmt|0", "ctx": 32768, "tin": 974, "tout": 1316, "as_text": 0, "sec": 28.8, "write": 49.4, "drafted": 1038, "kept": 913, "cut": false}
+{"run": "spec|many-naga-7|scmt|0", "ctx": 32768, "tin": 735, "tout": 615, "as_text": 0, "sec": 12.8, "write": 54.3, "drafted": 471, "kept": 447, "cut": false}
+{"run": "spec|many-matplotlib-7|scmt|0", "ctx": 32768, "tin": 665, "tout": 894, "as_text": 0, "sec": 18.6, "write": 51.6, "drafted": 699, "kept": 631, "cut": false}
+{"run": "spec|many-sqlalchemy-7|scmt|0", "ctx": 32768, "tin": 882, "tout": 971, "as_text": 0, "sec": 20.3, "write": 52.8, "drafted": 747, "kept": 693, "cut": false}
+{"run": "spec|many-naga-8|scmt|0", "ctx": 32768, "tin": 1276, "tout": 2000, "as_text": 0, "sec": 41.9, "write": 51.5, "drafted": 1552, "kept": 1423, "cut": true}
+{"run": "spec|many-naga-8|scmt|0", "ctx": 32768, "tin": 1297, "tout": 2000, "as_text": 0, "sec": 37.8, "write": 53.3, "drafted": 1534, "kept": 1450, "cut": true}
+{"run": "spec|many-naga-8|scmt|0", "ctx": 32768, "tin": 1297, "tout": 2000, "as_text": 0, "sec": 37.3, "write": 53.8, "drafted": 1525, "kept": 1459, "cut": true}
+{"run": "spec|many-matplotlib-8|scmt|0", "ctx": 32768, "tin": 609, "tout": 827, "as_text": 0, "sec": 17.3, "write": 51.2, "drafted": 651, "kept": 577, "cut": false}
+{"run": "spec|many-sqlalchemy-8|scmt|0", "ctx": 32768, "tin": 641, "tout": 496, "as_text": 0, "sec": 10.4, "write": 53.3, "drafted": 384, "kept": 356, "cut": false}
+{"run": "spec|many-naga-9|scmt|0", "ctx": 32768, "tin": 689, "tout": 515, "as_text": 0, "sec": 11.1, "write": 52.1, "drafted": 402, "kept": 365, "cut": false}
+{"run": "spec|many-matplotlib-9|scmt|0", "ctx": 32768, "tin": 924, "tout": 1010, "as_text": 0, "sec": 20.7, "write": 53.9, "drafted": 777, "kept": 731, "cut": false}

@@ -1,0 +1,48 @@
+Round 1, SCMT (then called codemap): functions with missed or wrong callers, listed on 2026-12-26 with the frozen build of commit 450e71d, its own keys and scorer (only the printing was changed).
+All totals below are the same as in RESULTS-heldout.txt.
+   elf src/parse.rs parse_at NO WARNING MISS [('src/elf_bytes.rs', 'find_phdrs'), ('src/elf_bytes.rs', 'find_shdrs'), ('src/elf_bytes.rs', 'section_data'), ('src/elf_stream.rs', 'parse_program_headers'), ('src/elf_stream.rs', 'parse_section_headers'), ('src/elf_stream.rs', 'section_data'), ('src/gnu_symver.rs', 'next'), ('src/gnu_symver.rs', 'parse_verdef32_fuzz_too_short'), ('src/gnu_symver.rs', 'parse_verdef32_lsb'), ('src/gnu_symver.rs', 'parse_verdef64_fuzz_too_short'), ('src/gnu_symver.rs', 'parse_verdef64_msb'), ('src/gnu_symver.rs', 'parse_verdef_bad_version_errors'), ('src/gnu_symver.rs', 'parse_verneed32_fuzz_too_short'), ('src/gnu_symver.rs', 'parse_verneed32_lsb'), ('src/gnu_symver.rs', 'parse_verneed64_fuzz_too_short'), ('src/gnu_symver.rs', 'parse_verneed64_msb'), ('src/hash.rs', 'new'), ('src/note.rs', 'parse_at'), ('src/parse.rs', 'next'), ('src/parse.rs', 'test_u32_parse_at')] BAD []
+   elf src/parse.rs size_for NO WARNING MISS [('src/compression.rs', 'size_for'), ('src/dynamic.rs', 'size_for'), ('src/elf_stream.rs', 'parse_program_headers'), ('src/gnu_symver.rs', 'size_for'), ('src/hash.rs', 'size_for'), ('src/note.rs', 'size_for'), ('src/relocation.rs', 'size_for'), ('src/section.rs', 'size_for'), ('src/segment.rs', 'size_for'), ('src/symbol.rs', 'size_for')] BAD []
+   elf src/parse.rs validate_entsize NO WARNING MISS [('src/parse.rs', 'test_u32_validate_entsize')] BAD []
+   elf src/string_table.rs get NO WARNING MISS [('src/string_table.rs', 'test_empty_table_errors')] BAD []
+codemap   elf       rust    found  94.4%  wrong   0.0%  fully right  99%  blind   0  silent   0
+   exif src/exifimpl.rs fields WARNED MISS [('src/error.rs', 'fmt')] BAD []
+   exif src/tiff.rs get_field WARNED MISS [('src/exifimpl.rs', 'get_field')] BAD []
+   exif src/value.rs parse_short WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_long WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_rational WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_sshort WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_slong WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_srational WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_float WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+   exif src/value.rs parse_double WARNED MISS [('src/value.rs', 'get_type_info')] BAD []
+codemap   exif      rust    found  97.7%  wrong   0.0%  fully right  96%  blind   7  silent   0
+   fancy src/analyze.rs analyze NO WARNING MISS [('src/lib.rs', 'new_options')] BAD []
+   fancy src/compile.rs compile NO WARNING MISS [('src/lib.rs', 'new_options')] BAD []
+   fancy src/lib.rs default NO WARNING MISS [('src/compile.rs', 'new')] BAD []
+   fancy src/optimize.rs optimize NO WARNING MISS [('src/lib.rs', 'new_options')] BAD []
+codemap   fancy     rust    found  99.2%  wrong   0.0%  fully right  99%  blind   0  silent   0
+   jinja2 jinja2/async_utils.py async_variant NO WARNING MISS [('jinja2/filters.py', 'do_first'), ('jinja2/filters.py', 'do_groupby'), ('jinja2/filters.py', 'do_join'), ('jinja2/filters.py', 'do_list'), ('jinja2/filters.py', 'do_map'), ('jinja2/filters.py', 'do_reject'), ('jinja2/filters.py', 'do_rejectattr'), ('jinja2/filters.py', 'do_select'), ('jinja2/filters.py', 'do_selectattr'), ('jinja2/filters.py', 'do_slice'), ('jinja2/filters.py', 'do_sum'), ('jinja2/filters.py', 'do_unique')] BAD []
+   jinja2 jinja2/ext.py preprocess WARNED MISS [('jinja2/environment.py', 'preprocess')] BAD []
+codemap   jinja2    python  found  98.3%  wrong   0.0%  fully right 100%  blind   2  silent   1
+   markdown markdown/blockprocessors.py test WARNED MISS [('markdown/blockparser.py', 'parseBlocks')] BAD []
+   markdown markdown/blockprocessors.py run WARNED MISS [('markdown/blockparser.py', 'parseBlocks')] BAD []
+   markdown markdown/postprocessors.py run WARNED MISS [('markdown/core.py', 'convert'), ('markdown/extensions/toc.py', 'run'), ('markdown/extensions/toc.py', 'run_postprocessors')] BAD []
+   markdown markdown/preprocessors.py run WARNED MISS [('markdown/core.py', 'convert')] BAD []
+   markdown markdown/treeprocessors.py run WARNED MISS [('markdown/core.py', 'convert'), ('markdown/extensions/toc.py', 'build_toc_div')] BAD []
+   markdown markdown/util.py deprecated NO WARNING MISS [('markdown/extensions/toc.py', 'get_name'), ('markdown/extensions/toc.py', 'stashedHTML2text')] BAD []
+codemap   markdown  python  found  96.9%  wrong   0.0%  fully right  98%  blind   6  silent   1
+   requests requests/cookies.py set_cookie NO WARNING MISS [] BAD [('requests/cookies.py', 'merge_cookies')]
+codemap   requests  python  found 100.0%  wrong   0.6%  fully right  99%  blind   0  silent   0
+codemap   TOTAL     rust    found  96.9%  wrong   0.0%  fully right  98%  blind   7  silent   0
+codemap   TOTAL     python  found  98.2%  wrong   0.1%  fully right  99%  blind   8  silent   2
+codemap   TOTAL     all     found  97.5%  wrong   0.0%  fully right  99%  blind  15  silent   2
+codemap   SEARCH code 23/23 of 24, documents 6/6 of 10 (in 500 / 2500 tokens), mean answer 556 tokens; 97s
+
+
+Search and document questions missed, same build, three repeats with the same outcome:
+MISS fancy | throw away saved states after an atomic group | wanted ['src/vm.rs::backtrack_cut'] | False False
+MISS program02 | private question 12 | wanted ['program02/doc05.md'] | False False
+MISS program02 | private question 13 | wanted ['program02/doc06.md'] | False False
+MISS program02 | private question 17 | wanted ['program02/doc10.md'] | False False
+MISS program02 | private question 19 | wanted ['program02/doc12.md'] | False False
+{'code': [23, 23, 24], 'doc': [6, 6, 10]} mean tokens 556

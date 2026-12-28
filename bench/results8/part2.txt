@@ -1,0 +1,83 @@
+new7: CODE first3 30/50 1/rank 0.527 in 500 tokens 39 | DOCS first3 17/25 1/rank 0.551 in 500 tokens 19 | TOTAL 47/75 | mean tokens 460
+   first3 by language: Rust 11/15, Python 9/15, C 6/10, C++ 4/10 | avoids the words 11 /30, may use them 19 /20
+new8: CODE first3 31/50 1/rank 0.539 in 500 tokens 39 | DOCS first3 16/25 1/rank 0.602 in 500 tokens 18 | TOTAL 47/75 | mean tokens 456
+   first3 by language: Rust 11/15, Python 10/15, C 6/10, C++ 4/10 | avoids the words 12 /30, may use them 19 /20
+answer length new/old 0.991
+
+place of the first right answer, 99 = not shown
+ old new
+   3   2    walkdir: do not go into folders that live on another disk
+  99  99    walkdir: notice a symbolic link that points back to one of its own parents
+   1   1    walkdir: yield the children of a folder before the folder itself
+   1   1    walkdir: limit the number of open file descriptors
+   2   2    walkdir: skip hidden directories with a filter
+   4   1  + hound: fail when a sample is too large for the chosen number of bits
+   1   1    hound: add more audio to the end of an existing file
+  13  99    hound: choose the default loudspeaker positions, left, right and centre
+   1   1    hound: seek to a point in time
+   1   1    hound: read the fmt chunk of a wave file
+   2   5  - similar: suggest the nearest known word for a misspelled one
+   1   1    similar: how alike two texts are, as a number between 0 and 1
+   1   1    similar: give up on the exact comparison when it takes too long
+   4   4    similar: split text into words
+   1   1    similar: find the middle snake of two sequences
+  99  99    httpx: do not leak the login when the server sends us to another website
+  99  99    httpx: hide passwords when printing a request
+   2   1    httpx: find out how many bytes an upload has without reading it
+   1   1    httpx: build the digest authentication header
+   1   1    httpx: choose the transport for a url, such as a proxy
+   2   1    marshmallow: write into a nested dictionary using a path with dots
+  99  99    marshmallow: take one attribute out of a nested object instead of the whole object
+   3   2    marshmallow: combine two sets of problems found in the input
+   3   2    marshmallow: create a schema class from a dictionary of fields
+   1   1    marshmallow: convert a unix timestamp to a datetime
+   4   8    sqlparse: remove remarks from the query
+   4   3  + sqlparse: cut a script into separate queries at the right places
+   7  20    sqlparse: turn a query into a variable assignment for another programming language
+   1   1    sqlparse: get the type of a statement, such as SELECT or INSERT
+   1   3    sqlparse: change the case of keywords
+  18  11    cjson: decode a backslash u escape into real characters
+   1   1    cjson: make the text smaller by dropping blanks and remarks
+  99  99    cjson: are two values equal, whatever the order of their members
+   3   3    cjson: duplicate an item with all its children
+   1   1    cjson: generate a patch from the difference between two objects
+  11  13    zlib: recover after damaged data by looking for the next good spot
+   2   1    zlib: guess whether the input is text or binary
+  99  99    zlib: join the checksums of two pieces without reading them again
+   1   1    zlib: upper bound on the compressed size
+   1   1    zlib: find the longest match in the window
+  99  99    fmt: how many columns a text takes on the terminal, with wide Asian characters
+  99  99    fmt: print quotes and line breaks as backslash sequences
+  99  99    fmt: put a comma between every three figures of a large number
+   1   1    fmt: count the digits of an integer
+   1   2    fmt: write the ISO week of the year
+  19  99    plog: move older output aside once the current one has grown too big
+  13  11    plog: show errors in red on the terminal
+  99  11    plog: use CRLF on Windows and LF elsewhere
+   1   2    plog: convert a string to a severity
+   1   1    plog: process the function name to remove the return type and arguments
+   2   3    docs: search inside files that contain null bytes
+   1   1    docs: files written in UTF-16 or an old Latin alphabet
+   1   1    docs: run a tool over each file before it is searched, such as turning a PDF into text
+   4   3  + docs: save my favourite flags so I do not have to type them each time
+   1   1    docs: swap the matched text for something else in the printed output
+  99  99    docs: results come out in a different order on every run
+  99  99    docs: the terminal keeps the wrong colours after I interrupt a search
+  99  99    docs: use look-ahead or refer back to a captured group in a pattern
+   3   1    docs: find a pattern that spans more than one line
+  99  99    docs: searching for thousands of words from a list is slow
+   3   4  - docs: ask "are you sure" before running a dangerous recipe
+  99  99    docs: pick a recipe from an interactive menu
+   3   8  - docs: keep going when a command in the recipe fails
+  99  99    docs: look for recipes in the folder above when they are not found here
+   1   1    docs: write two curly braces literally in a recipe
+   1   1    docs: embed my own data which the decoder ignores
+   3   1    docs: use one of the last three match distances again
+   1   1    docs: sizes of the four streams so that they can be decoded in parallel
+   1   1    docs: layout of a file with a trained dictionary
+   1   1    docs: how much memory is needed to decompress a frame
+   1   1    docs: watch log lines of many pods as they arrive
+   1   1    docs: open the finder in a floating popup window
+   1   1    docs: refresh the list of processes with a key
+   2   1    docs: browse commits and branches of a repository
+   5  99    docs: change the colours of the finder

@@ -1,0 +1,20 @@
+new7: CODE first3 19/36, in 500 tokens 33, 1/rank 0.437 | DOCS first3 14/18, 1/rank 0.574 | TOTAL 33 | mean tokens code 634 docs 214 | program02 first3 4/10 | dev top1 9 top3 18 top5 21 of 28 mean 1/rank 0.512
+r8b: CODE first3 20/36, in 500 tokens 31, 1/rank 0.470 | DOCS first3 12/18, 1/rank 0.607 | TOTAL 32 | mean tokens code 623 docs 219 | program02 first3 5/10 | dev top1 12 top3 19 top5 20 of 28 mean 1/rank 0.556
+r8c: CODE first3 25/36, in 500 tokens 34, 1/rank 0.558 | DOCS first3 14/18, 1/rank 0.562 | TOTAL 39 | mean tokens code 602 docs 217 | program02 first3 6/10 | dev top1 13 top3 19 top5 20 of 28 mean 1/rank 0.579
+r8d: CODE first3 24/36, in 500 tokens 34, 1/rank 0.548 | DOCS first3 12/18, 1/rank 0.607 | TOTAL 36 | mean tokens code 610 docs 219 | program02 first3 5/10 | dev top1 12 top3 19 top5 20 of 28 mean 1/rank 0.556
+
+questions where the first 3 differ (99 = not shown): new7 r8b r8c r8d
+code [2, 4, 1, 1] substitute every match in a string
+code [4, 7, 2, 2] turn a template expression into a python function
+code [4, 4, 2, 2] walk over the direct children in the syntax tree
+code [4, 3, 3, 3] detect the text encoding of a JSON answer
+code [3, 2, 4, 4] strip the quote sign at the start of a line
+code [5, 5, 1, 1] make a valid attribute name
+code [4, 4, 2, 6] private question 03
+code [6, 3, 3, 2] private question 05
+code [3, 5, 5, 6] private question 07
+code [99, 15, 2, 2] read one record from the file into an existing buffer
+code [99, 99, 3, 3] guess the type of a text field, number or string
+code [4, 3, 4, 4] add a whole folder to the archive
+docs [3, 7, 3, 7] read the clock on Windows
+docs [2, 5, 3, 5] where does the browser build get its zone database

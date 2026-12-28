@@ -1,0 +1,5 @@
+top1 7 top3 14 top5 15 of 18 mean tokens 638
+top1 7 top3 14 top5 15 of 18 mean tokens 214
+first 3 places the same: 28 of 28; mean tokens 619 -> 229
+[13, 12, 4, 3, 6, 5, 3, 9, 1, 25, 99, 1, 1, 4] mean 1/rank 0.35
+[13, 12, 4, 3, 6, 5, 3, 9, 1, 25, 99, 1, 1, 4] mean 1/rank 0.35

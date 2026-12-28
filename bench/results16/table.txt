@@ -1,0 +1,29 @@
+solo     runs 174/174 right [43, 39, 43] = 72 % | found 1555/1764 wrong 143 | no answer 1 | sec 14.8 | 62.7 tok/s | written 827 | card 1642 MiB
+spec     runs 174/174 right [38, 40, 35] = 65 % | found 1382/1764 wrong 424 | no answer 2 | sec 20.0 | 46.8 tok/s | written 862 | card 2658 MiB | drafts kept 88 %
+plain    runs 174/174 right [42, 40, 43] = 72 % | found 1539/1764 wrong 198 | no answer 1 | sec 16.0 | 64.0 tok/s | written 928 | card 1848 MiB
+ollama   runs 174/174 right [31, 39, 41] = 64 % | found 1335/1764 wrong 459 | no answer 3 | sec 35.4 | 27.1 tok/s | written 916 | card 2886 MiB
+2b-off   runs 174/174 right [31, 26, 25] = 47 % | found 1303/1764 wrong 292 | no answer 18 | sec 11.7 | 59.4 tok/s | written 603 | card 1654 MiB
+4b-solo  runs 174/174 right [42, 40, 40] = 70 % | found 1728/1764 wrong 53 | no answer 0 | sec 9.4 | 23.4 tok/s | written 183 | card 3392 MiB
+4b-spec  runs 28/174 right [21, 0, 0] = 75 % | found 117/120 wrong 9 | no answer 0 | sec 6.0 | 20.8 tok/s | written 97 | card 3694 MiB | drafts kept 93 %
+4b-think runs 174/174 right [50, 50, 49] = 86 % | found 1725/1764 wrong 37 | no answer 0 | sec 28.5 | 29.9 tok/s | written 805 | card 3384 MiB
+solo - spec: +7 points, 95 % range -1 to +16
+solo - plain: +0 points, 95 % range -7 to +7
+solo - ollama: +8 points, 95 % range -1 to +16
+solo - 2b-off: +25 points, 95 % range +16 to +34  REAL
+solo - 4b-solo: +2 points, 95 % range -10 to +14
+solo - 4b-think: -14 points, 95 % range -21 to -7  REAL
+spec - plain: -7 points, 95 % range -15 to +1
+spec - ollama: +1 points, 95 % range -9 to +11
+spec - 2b-off: +18 points, 95 % range +7 to +29  REAL
+spec - 4b-solo: -5 points, 95 % range -17 to +8
+spec - 4b-think: -21 points, 95 % range -29 to -12  REAL
+plain - ollama: +8 points, 95 % range -1 to +17
+plain - 2b-off: +25 points, 95 % range +15 to +35  REAL
+plain - 4b-solo: +2 points, 95 % range -11 to +14
+plain - 4b-think: -14 points, 95 % range -21 to -7  REAL
+ollama - 2b-off: +17 points, 95 % range +6 to +28  REAL
+ollama - 4b-solo: -6 points, 95 % range -18 to +6
+ollama - 4b-think: -22 points, 95 % range -29 to -15  REAL
+2b-off - 4b-solo: -23 points, 95 % range -37 to -8  REAL
+2b-off - 4b-think: -39 points, 95 % range -49 to -29  REAL
+4b-solo - 4b-think: -16 points, 95 % range -25 to -6  REAL

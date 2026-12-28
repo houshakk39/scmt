@@ -1,0 +1,4 @@
+solo    right 43/58 | found 530/588 wrong 53 | forgiving 44 | no answer 0 | sec 16 | written/time 63.0 tok/s | written per question 909 | peak card 1642 MiB
+spec    right 38/58 | found 465/588 wrong 103 | forgiving 38 | no answer 1 | sec 21 | written/time 46.9 tok/s | written per question 912 | peak card 2658 MiB
+plain   right 42/58 | found 490/588 wrong 62 | forgiving 43 | no answer 1 | sec 16 | written/time 63.8 tok/s | written per question 893 | peak card 1848 MiB
+ollama  right 31/58 | found 387/588 wrong 240 | forgiving 35 | no answer 1 | sec 36 | written/time 26.9 tok/s | written per question 927 | peak card 2886 MiB

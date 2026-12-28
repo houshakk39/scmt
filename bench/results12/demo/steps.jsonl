@@ -1,0 +1,6 @@
+{"run": "qwen3.5-2b|demo|scmt|0", "ollama": "0.40.26", "tin": 473, "tout": 265, "as_text": 0, "sec": 37.4, "cut": false}
+{"run": "qwen3-4b|demo|scmt|0", "ollama": "0.40.26", "tin": 328, "tout": 2000, "as_text": 0, "sec": 384.7, "cut": true}
+{"run": "qwen3-4b|demo|scmt|0", "ollama": "0.40.26", "tin": 344, "tout": 815, "as_text": 0, "sec": 106.1, "cut": false}
+{"run": "granite-6k|demo|scmt|0", "ollama": "0.40.26", "tin": 486, "tout": 719, "as_text": 0, "sec": 26.5, "cut": false}
+{"run": "qwen3-1.7b|demo|scmt|0", "ollama": "0.40.26", "tin": 328, "tout": 311, "as_text": 0, "sec": 15.2, "cut": false}
+{"run": "granite-16k|demo|scmt|0", "ollama": "0.40.26", "tin": 486, "tout": 570, "as_text": 0, "sec": 59.8, "cut": false}

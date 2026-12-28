@@ -1,0 +1,10 @@
+tinyxml2: answers 253 (name not known 0) | found 596/597 = 99.83% | wrong 6/660 = 0.91% | virtual or pointer calls listed 57 | other #if branch 1 | silently incomplete 0/253 = 0.00% | with a warning 33
+pugixml: answers 515 (name not known 3) | found 4397/4474 = 98.28% | wrong 0/4410 = 0.00% | virtual or pointer calls listed 4 | other #if branch 9 | silently incomplete 0/515 = 0.00% | with a warning 71
+jsoncpp: answers 289 (name not known 3) | found 1152/1266 = 91.00% | wrong 32/1217 = 2.63% | virtual or pointer calls listed 30 | other #if branch 3 | silently incomplete 17/289 = 5.88% | with a warning 49
+yamlcpp: answers 562 (name not known 16) | found 2161/3850 = 56.13% | wrong 2/2164 = 0.09% | virtual or pointer calls listed 1 | other #if branch 0 | silently incomplete 16/562 = 2.85% | with a warning 95
+leveldb: answers 987 (name not known 11) | found 2029/2480 = 81.81% | wrong 9/2260 = 0.40% | virtual or pointer calls listed 220 | other #if branch 2 | silently incomplete 55/987 = 5.57% | with a warning 243
+WebServer: answers 70 (name not known 0) | found 53/54 = 98.15% | wrong 0/81 = 0.00% | virtual or pointer calls listed 28 | other #if branch 0 | silently incomplete 0/70 = 0.00% | with a warning 5
+WiFi: answers 174 (name not known 2) | found 181/183 = 98.91% | wrong 9/218 = 4.13% | virtual or pointer calls listed 27 | other #if branch 1 | silently incomplete 2/174 = 1.15% | with a warning 2
+Update: answers 31 (name not known 1) | found 32/32 = 100.00% | wrong 0/32 = 0.00% | virtual or pointer calls listed 0 | other #if branch 0 | silently incomplete 0/31 = 0.00% | with a warning 1
+Preferences: answers 38 (name not known 0) | found 14/14 = 100.00% | wrong 0/14 = 0.00% | virtual or pointer calls listed 0 | other #if branch 0 | silently incomplete 0/38 = 0.00% | with a warning 0
+HTTPClient: answers 49 (name not known 1) | found 61/61 = 100.00% | wrong 1/64 = 1.56% | virtual or pointer calls listed 2 | other #if branch 0 | silently incomplete 0/49 = 0.00% | with a warning 1

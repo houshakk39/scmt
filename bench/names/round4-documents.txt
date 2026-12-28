@@ -1,0 +1,41 @@
+Round 4, 18 document questions: place of the right section (99 = not shown), listed on 2026-12-26 with the two frozen builds. Totals as in results4/.
+== old
+4 read the clock on Windows
+3 how is the local zone found on Android
+99 where does the browser build get its zone database
+1 set the zone by hand with a variable when detection fails
+5 point the library to another copy of the zone files
+1 why are extra seconds inserted in UTC ignored
+1 why does a zone have to be cloned instead of copied
+2 reason for having both Span and SignedDuration
+2 why was the project given its name
+99 show how far loading has got
+2 load a picture from memory instead of from a file
+7 read only the red and green colour components
+1 write mip maps
+1 meaning of leftmost first and leftmost longest
+1 quickly skip to places where a match could start
+4 use the certificates of the operating system
+1 go through a SOCKS server
+99 give up when the server does not answer in time
+top1 7 top3 11 top5 14 of 18 mean tokens 265
+== new
+3 read the clock on Windows
+3 how is the local zone found on Android
+2 where does the browser build get its zone database
+1 set the zone by hand with a variable when detection fails
+8 point the library to another copy of the zone files
+2 why are extra seconds inserted in UTC ignored
+1 why does a zone have to be cloned instead of copied
+1 reason for having both Span and SignedDuration
+2 why was the project given its name
+14 show how far loading has got
+2 load a picture from memory instead of from a file
+5 read only the red and green colour components
+1 write mip maps
+1 meaning of leftmost first and leftmost longest
+1 quickly skip to places where a match could start
+3 use the certificates of the operating system
+1 go through a SOCKS server
+11 give up when the server does not answer in time
+top1 7 top3 14 top5 15 of 18 mean tokens 638

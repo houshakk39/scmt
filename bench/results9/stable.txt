@@ -1,0 +1,3 @@
+new8: 425 questions, 3 with more than one answer in 10 runs
+new9: 425 questions, 0 with more than one answer in 10 runs
+new9 gives an answer that new8 never gave: 0 of 425

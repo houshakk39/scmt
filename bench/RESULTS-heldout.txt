@@ -1,0 +1,34 @@
+codegraph elf       rust    found  72.2%  wrong   8.5%  fully right  87%  blind  14  silent  14
+codegraph exif      rust    found  87.9%  wrong   0.3%  fully right  90%  blind  10  silent  10
+codegraph fancy     rust    found  99.6%  wrong   3.2%  fully right  96%  blind   0  silent   0
+codegraph jinja2    python  found  95.4%  wrong   0.1%  fully right  98%  blind   4  silent   4
+codegraph markdown  python  found  86.2%  wrong   1.4%  fully right  94%  blind  10  silent  10
+codegraph requests  python  found  99.4%  wrong   2.2%  fully right  97%  blind   1  silent   1
+codegraph TOTAL     rust    found  85.6%  wrong   4.1%  fully right  91%  blind  24  silent  24
+codegraph TOTAL     python  found  93.6%  wrong   0.7%  fully right  97%  blind  15  silent  15
+codegraph TOTAL     all     found  89.3%  wrong   2.5%  fully right  94%  blind  39  silent  39
+codegraph SEARCH code 10/15 of 24, documents 0/0 of 10 (in 500 / 2500 tokens), mean answer 3070 tokens; 29s
+
+ripwire   elf       rust    found  83.1%  wrong  13.1%  fully right  89%  blind   6  silent   6
+ripwire   exif      rust    found  89.5%  wrong   5.5%  fully right  91%  blind  15  silent  14
+ripwire   fancy     rust    found  80.3%  wrong  12.6%  fully right  90%  blind   8  silent   8
+ripwire   jinja2    python  found  98.5%  wrong   7.2%  fully right  96%  blind   1  silent   1
+ripwire   markdown  python  found  98.2%  wrong  15.5%  fully right  89%  blind   1  silent   1
+ripwire   requests  python  found  99.4%  wrong   7.5%  fully right  95%  blind   1  silent   1
+ripwire   TOTAL     rust    found  84.1%  wrong  10.6%  fully right  90%  blind  29  silent  28
+ripwire   TOTAL     python  found  98.5%  wrong   9.5%  fully right  94%  blind   3  silent   3
+ripwire   TOTAL     all     found  90.8%  wrong  10.1%  fully right  92%  blind  32  silent  31
+ripwire   SEARCH code 15/24 of 24, documents 3/4 of 10 (in 500 / 2500 tokens), mean answer 2829 tokens; 12s
+
+codemap   elf       rust    found  94.4%  wrong   0.0%  fully right  99%  blind   0  silent   0
+codemap   exif      rust    found  97.7%  wrong   0.0%  fully right  96%  blind   7  silent   0
+codemap   fancy     rust    found  99.2%  wrong   0.0%  fully right  99%  blind   0  silent   0
+codemap   jinja2    python  found  98.3%  wrong   0.0%  fully right 100%  blind   2  silent   1
+codemap   markdown  python  found  96.9%  wrong   0.0%  fully right  98%  blind   6  silent   1
+codemap   requests  python  found 100.0%  wrong   0.6%  fully right  99%  blind   0  silent   0
+codemap   TOTAL     rust    found  96.9%  wrong   0.0%  fully right  98%  blind   7  silent   0
+codemap   TOTAL     python  found  98.2%  wrong   0.1%  fully right  99%  blind   8  silent   2
+codemap   TOTAL     all     found  97.5%  wrong   0.0%  fully right  99%  blind  15  silent   2
+codemap   SEARCH code 23/23 of 24, documents 6/6 of 10 (in 500 / 2500 tokens), mean answer 556 tokens; 97s
+
+exit 0

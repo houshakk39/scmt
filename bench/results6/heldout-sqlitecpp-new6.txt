@@ -1,0 +1,4 @@
+answers 89 (name not known 0) | found 517/518 = 99.81% | wrong 2/523 = 0.38% | virtual or pointer calls listed 0 | other #if branch 4 | silently incomplete 1/89 = 1.12% | with a warning 1
+  miss (False, 'getExamplePath', ['examples/example1/main.cpp|507'])
+  wrong ('SQLite::Statement::getColumns', 'include/SQLiteCpp/Column.h|251', 'SQLite::Statement::getColumns', [('include/SQLiteCpp/Column.h', 255)])
+  wrong ('SQLite::Statement::reset', 'tests/Column_test.cpp|265', 'Column_shared_ptr_Test::Column_shared_ptr_Test', [('tests/Column_test.cpp', 278), ('tests/Column_test.cpp', 283), ('tests/Column_test.cpp', 292)])

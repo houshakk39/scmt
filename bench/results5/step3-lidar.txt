@@ -1,0 +1,3 @@
+impact: asked 431 (left out 24) | listed 633/633 = 100.00% | listed or warned 100.00% | silently incomplete answers 0 | not in the key 0/633 = 0.00%
+path, 200 random pairs: agrees 200/200 = 100.0% | the key has a chain for 0 | steps that are no edge 0
+path, 200 pairs with a chain (no mark): agrees 200/200 = 100.0% | the key has a chain for 200 | steps that are no edge 0
